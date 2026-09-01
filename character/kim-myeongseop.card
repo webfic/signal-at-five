@@ -1,0 +1,15 @@
+type: character
+id: kim-myeongseop
+name: 김명섭
+profile: profile/kim-myeongseop.png
+role: supporting
+attributes: {}
+tags: []
+traits: []
+description:
+  - 국어교사이자 방송부 고문. 아이들을 지켜보는 유일한 어른.
+voice: []
+desire: []
+relations: []
+arc: []
+recentDialogues: []

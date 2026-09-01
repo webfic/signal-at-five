@@ -1,0 +1,19 @@
+type: scene
+id: 10-scene-3-2
+title: 장마 전의 우산
+characters:
+  - seo-jina
+  - lee-dohyun
+  - park-yeonwoo
+location: 5월 말 학교 정문과 버스정류장
+targetWordCount: 15000
+purpose: 진아와 도현이 하교길에 함께 걸으며 현실의 공통점을 만든다.
+conflict: 도현은 아르바이트 시간 때문에 우산을 빌려도 같이 갈 수 없다고 선을 긋는다.
+twist: 연우가 두 사람에게 우산 하나를 떠넘기고 먼저 떠난다.
+emotionalShift: 진아는 젖은 어깨가 닿을 듯한 거리에서 말수가 줄어든다.
+foreshadowing:
+  - 도현의 급한 근무 일정
+  - 연우의 의도적인 배려
+neededCanon:
+  - 도현은 시간을 돈처럼 아껴 쓴다.
+  - 진아와 도현은 같은 학교 학생이다.

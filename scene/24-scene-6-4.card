@@ -1,0 +1,21 @@
+type: scene
+id: 24-scene-6-4
+title: 의심의 방향
+characters:
+  - seo-jina
+  - lee-sugyeong
+  - kim-myeongseop
+  - han-yujeong
+location: 학생회실과 교무실 앞
+targetWordCount: 15000
+purpose: 유출 범인을 단정하지 않고 조연들의 독립된 목적을 드러낸다.
+conflict: 수경은 방송 중단을 요구하고 유정은 학생회가 유출에 관여했을 수 있다고 의심한다.
+twist: 명섭은 학교 서버 관리자에게도 접근 기록이 남지 않았다고 밝힌다.
+emotionalShift: 진아는 누구도 쉽게 믿을 수 없다는 감각에 목이 마른다.
+foreshadowing:
+  - 접근 기록 공백
+  - 수경의 학생회 선거 목적
+  - 유정의 파일 정리
+neededCanon:
+  - 수경은 학교 행사와 학생회 신뢰를 지키려 한다.
+  - 명섭은 방송부를 보호하려 하지만 학교 규정을 따라야 한다.

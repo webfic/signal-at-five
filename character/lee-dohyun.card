@@ -1,0 +1,15 @@
+type: character
+id: lee-dohyun
+name: 이도현
+profile: profile/lee-dohyun.png
+role: main
+attributes: {}
+tags: []
+traits: []
+description:
+  - 2학년. 말수 적은 낙제생. 오토바이 정비에 재능이 있고 자퇴를 생각한다.
+voice: []
+desire: []
+relations: []
+arc: []
+recentDialogues: []

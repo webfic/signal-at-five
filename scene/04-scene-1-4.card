@@ -1,0 +1,19 @@
+type: scene
+id: 04-scene-1-4
+title: 첫 번째 답장
+characters:
+  - seo-jina
+  - lee-dohyun
+  - han-yujeong
+location: 3월 늦은 오후 방송실
+targetWordCount: 15000
+purpose: 도현이 방송에 답하는 두 번째 사연을 보내고 둘의 익명 대화를 시작한다.
+conflict: 유정은 답장 형식의 방송이 청취자를 늘릴 수 있다며 진아를 설득한다.
+twist: 도현의 새 사연에는 진아가 방송에서 했던 말이 그대로 인용되어 있다.
+emotionalShift: 진아는 누군가가 자기 목소리를 기다렸다는 사실에 조심스레 웃는다.
+foreshadowing:
+  - DJ와 청취자의 연재 사연
+  - 사연 보관 파일
+neededCanon:
+  - 사연은 방송실 공동 태블릿으로 접수된다.
+  - 진아는 DJ명을 아직 공개하지 않는다.

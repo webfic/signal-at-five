@@ -1,0 +1,19 @@
+type: scene
+id: 16-scene-4-4
+title: 목소리의 얼굴
+characters:
+  - seo-jina
+  - lee-dohyun
+location: 방학식 날 저녁 잠긴 방송실 앞
+targetWordCount: 15000
+purpose: 정체 공개를 통해 전반부를 끝내고 관계의 조건을 완전히 바꾼다.
+conflict: 진아는 도현의 사연 답장을 읽으려 하고 도현은 진아가 DJ인지 확인하려 한다.
+twist: 정전된 방송실에서 진아가 어둠 속 마이크로 사연의 마지막 답을 말하고, 도현이 자신의 이름을 밝힌다.
+emotionalShift: 진아는 놀라 물러났다가 도현의 목소리를 듣고 멈춘다.
+foreshadowing:
+  - 정전된 방송실
+  - 정체를 안 뒤의 익명 규칙 붕괴
+neededCanon:
+  - 정체 공개는 16번째 씬이다.
+  - 진아는 도현이 익명 사연자였음을 안다.
+  - 도현은 진아가 익명 DJ였음을 안다.

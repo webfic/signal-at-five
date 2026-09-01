@@ -1,0 +1,15 @@
+type: character
+id: lee-sugyeong
+name: 이수경
+profile: profile/lee-sugyeong.png
+role: supporting
+attributes: {}
+tags: []
+traits: []
+description:
+  - 도현의 누나. 집안 사정을 쥐고 있다.
+voice: []
+desire: []
+relations: []
+arc: []
+recentDialogues: []

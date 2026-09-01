@@ -1,0 +1,19 @@
+type: scene
+id: 17-scene-5-1
+title: 방학의 편집실
+characters:
+  - seo-jina
+  - lee-dohyun
+  - han-yujeong
+location: 8월 방학 중 방송실
+targetWordCount: 15000
+purpose: 정체를 안 두 사람이 녹음 방송을 함께 편집하며 어색한 친밀감을 만든다.
+conflict: 진아는 사연자 도현에게 이전처럼 답할 수 없고 도현은 방송을 그만두라고 말하지 못한다.
+twist: 유정이 둘의 침묵을 보고 이미 무언가 달라졌음을 알아챈다.
+emotionalShift: 진아는 도현의 이름을 부른 뒤 이어폰을 고쳐 쓴다.
+foreshadowing:
+  - 유정의 관찰
+  - 정체를 아는 관계의 어색함
+neededCanon:
+  - 유정은 정체 공개 사실을 아직 모른다.
+  - 진아와 도현은 방학에도 방송부 일을 한다.

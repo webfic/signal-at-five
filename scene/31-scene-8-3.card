@@ -1,0 +1,21 @@
+type: scene
+id: 31-scene-8-3
+title: 존속 판정
+characters:
+  - seo-jina
+  - han-yujeong
+  - kim-myeongseop
+  - lee-sugyeong
+  - lee-dohyun
+location: 11월 수능 전 학생회관
+targetWordCount: 15000
+purpose: 방송부 폐부 위기를 해결하고 조연들의 목적을 결산한다.
+conflict: 심사위원은 유출 사고를 이유로 방송부 신뢰 회복이 충분한지 묻는다.
+twist: 수경이 학생회 공식 자료로 피해자 보호 규칙과 청취자 의견서를 제출하고, 명섭이 방송부 존속을 승인받는다.
+emotionalShift: 진아는 결과를 듣고도 바로 울지 못하다가 유정과 끌어안는다.
+foreshadowing:
+  - 방송부의 다음 학기
+  - 진아의 실명 방송
+neededCanon:
+  - 방송부는 조건부로 존속한다.
+  - 유정은 사연 관리 규칙을 맡고 수경은 학생회 협력 창구가 된다.

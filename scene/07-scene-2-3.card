@@ -1,0 +1,20 @@
+type: scene
+id: 07-scene-2-3
+title: 듣고 있다는 증거
+characters:
+  - seo-jina
+  - lee-dohyun
+  - seo-jina
+  - han-yujeong
+location: 점심 방송과 각 교실
+targetWordCount: 15000
+purpose: 진아가 도현의 사연을 바탕으로 청취자 참여 방송을 성공시킨다.
+conflict: 진아는 사연의 세부를 지키면서도 공감할 수 있는 답을 만들어야 한다.
+twist: 교실에서 도현이 이어폰을 빼고 방송을 끝까지 듣는 모습을 진아가 창문 너머 본다.
+emotionalShift: 진아는 자기 목소리가 도현에게 닿았다는 확신으로 숨을 고른다.
+foreshadowing:
+  - 교실 반응을 기록하는 청취율표
+  - 도현의 반쯤 지운 사연 초안
+neededCanon:
+  - 라디오 장면은 진아의 원고와 교실 반응을 교차한다.
+  - 진아는 도현이 사연자라는 사실을 모른다.

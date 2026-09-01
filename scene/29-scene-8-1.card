@@ -1,0 +1,19 @@
+type: scene
+id: 29-scene-8-1
+title: 남겨진 사연함
+characters:
+  - seo-jina
+  - han-yujeong
+  - kim-myeongseop
+location: 11월 초 방송실
+targetWordCount: 15000
+purpose: 회복 방송 후 학생들의 반응으로 방송부 존속 가능성을 보여준다.
+conflict: 진아는 사연함을 다시 열어도 되는지 망설이고 명섭은 피해자 보호 기준을 확인한다.
+twist: 새 사연들은 개인 고백 대신 방송부를 지켜 달라는 목소리로 가득하다.
+emotionalShift: 진아는 봉인해 둔 사연함 열쇠를 다시 돌린다.
+foreshadowing:
+  - 방송부 존속 심사
+  - 새로운 사연 운영 규칙
+neededCanon:
+  - 사연함은 동의와 삭제 기한을 명시한 새 규칙으로 재개된다.
+  - 명섭은 존속 심사 결과를 기다린다.

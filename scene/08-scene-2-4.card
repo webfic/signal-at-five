@@ -1,0 +1,20 @@
+type: scene
+id: 08-scene-2-4
+title: 봄 축제의 빈자리
+characters:
+  - seo-jina
+  - han-yujeong
+  - kim-myeongseop
+  - lee-sugyeong
+location: 4월 말 교내 봄 축제 무대
+targetWordCount: 15000
+purpose: 축제 방송을 통해 방송부의 가능성과 폐부 위기의 공식 신호를 함께 제시한다.
+conflict: 장비 부족으로 생방송이 흔들리고 명섭은 다음 예산 심사를 경고한다.
+twist: 예상보다 많은 학생이 익명 DJ에게 사연을 보내며 방송이 축제 화제가 된다.
+emotionalShift: 진아는 성공의 열기 속에서 곧 닥칠 심사를 의식한다.
+foreshadowing:
+  - 5월 동아리 운영 심사
+  - 폭증한 사연 데이터
+neededCanon:
+  - 방송부 폐부 여부는 이용률과 예산 심사에 달렸다.
+  - 명섭은 진아에게 개선안을 요구한다.

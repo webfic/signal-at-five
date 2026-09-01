@@ -1,0 +1,15 @@
+type: character
+id: han-yujeong
+name: 한유정
+profile: profile/han-yujeong.png
+role: supporting
+attributes: {}
+tags: []
+traits: []
+description:
+  - 진아의 친구이자 방송부 PD. 두 사람을 가장 먼저 알아본다.
+voice: []
+desire: []
+relations: []
+arc: []
+recentDialogues: []

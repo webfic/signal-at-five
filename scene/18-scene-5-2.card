@@ -1,0 +1,19 @@
+type: scene
+id: 18-scene-5-2
+title: 대학 설명회 포스터
+characters:
+  - seo-jina
+  - lee-dohyun
+  - park-yeonwoo
+location: 8월 말 진학 설명회 복도
+targetWordCount: 15000
+purpose: 도현의 진학 문제를 둘 사이의 직접 갈등으로 만든다.
+conflict: 진아는 도현이 설명회에 함께 가자고 한 약속을 취소하자 서운함을 숨긴다.
+twist: 도현은 아르바이트 추가 근무를 택했다는 사실만 짧게 말한다.
+emotionalShift: 진아는 붙잡고 싶은 마음을 포스터 가장자리만 구기며 삼킨다.
+foreshadowing:
+  - 추가 근무
+  - 도현의 약속 회피
+neededCanon:
+  - 도현은 생계 때문에 근무 시간을 늘린다.
+  - 진아는 도현의 사정을 전부 알지 못한다.

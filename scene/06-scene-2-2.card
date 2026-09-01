@@ -1,0 +1,19 @@
+type: scene
+id: 06-scene-2-2
+title: 편의점 앞의 저녁
+characters:
+  - seo-jina
+  - lee-dohyun
+  - park-yeonwoo
+location: 학교 근처 편의점
+targetWordCount: 15000
+purpose: 진아가 우연히 도현의 아르바이트 현장을 보고 그의 현실을 처음 엿본다.
+conflict: 도현은 진아가 자신을 본 것을 불편해하며 대화를 피한다.
+twist: 진아가 산 따뜻한 캔커피를 도현은 받지 못하고 연우에게 넘긴다.
+emotionalShift: 진아는 거절당한 손을 주머니에 넣고 도현의 피곤한 얼굴을 떠올린다.
+foreshadowing:
+  - 도현의 야간 아르바이트
+  - 진학 상담 안내문
+neededCanon:
+  - 도현은 방과 후 편의점에서 일한다.
+  - 연우는 도현의 근무를 대신 도와주기도 한다.

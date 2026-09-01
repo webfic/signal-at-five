@@ -1,0 +1,15 @@
+type: character
+id: park-yeonwoo
+name: 박연우
+profile: profile/park-yeonwoo.png
+role: supporting
+attributes: {}
+tags: []
+traits: []
+description:
+  - 학생회장. 진아의 공식적인 라이벌이자 삼각관계의 한 축.
+voice: []
+desire: []
+relations: []
+arc: []
+recentDialogues: []

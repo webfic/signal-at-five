@@ -1,0 +1,21 @@
+type: scene
+id: 14-scene-4-2
+title: 여름 공개 방송
+characters:
+  - seo-jina
+  - lee-dohyun
+  - han-yujeong
+  - lee-sugyeong
+  - kim-myeongseop
+location: 7월 교내 체육관 공개 방송 무대
+targetWordCount: 15000
+purpose: 방송부 존속 가능성을 증명할 공개 방송을 성공시키고 정체 긴장을 높인다.
+conflict: 수경은 행사 시간이 줄었다며 DJ의 얼굴 공개를 다시 요구한다.
+twist: 도현이 객석 사연으로 진아에게만 알아들을 수 있는 고백 같은 문장을 보낸다.
+emotionalShift: 진아는 원고를 쥔 손을 떨면서도 방송을 끝까지 이어 간다.
+foreshadowing:
+  - 도현의 특정 표현
+  - 공개 방송 녹음본
+neededCanon:
+  - 공개 방송은 방송부 존속 심사의 핵심 실적이다.
+  - 진아는 커튼 뒤에서 익명 DJ로 진행한다.

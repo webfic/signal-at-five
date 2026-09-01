@@ -1,0 +1,15 @@
+type: character
+id: seo-jina
+name: 서진아
+profile: profile/seo-jina.png
+role: main
+attributes: {}
+tags: []
+traits: []
+description:
+  - 2학년. 점심방송 익명 DJ '오후 다섯 시'. 마이크 앞에서만 당당하다.
+voice: []
+desire: []
+relations: []
+arc: []
+recentDialogues: []

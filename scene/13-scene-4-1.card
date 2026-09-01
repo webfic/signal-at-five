@@ -1,0 +1,19 @@
+type: scene
+id: 13-scene-4-1
+title: 모의고사 이후
+characters:
+  - seo-jina
+  - lee-dohyun
+  - park-yeonwoo
+location: 6월 모의고사 후 빈 교실
+targetWordCount: 15000
+purpose: 도현의 진학 포기 압박을 진아가 구체적으로 목격한다.
+conflict: 진아는 진학 상담을 권하지만 도현은 성적표를 접어 가방에 넣는다.
+twist: 도현이 장학금 안내보다 야간 근무 교대표를 먼저 챙긴다.
+emotionalShift: 진아는 도현에게 섣불리 괜찮다고 말하지 못하고 곁에 앉는다.
+foreshadowing:
+  - 도현의 진학 포기 압박
+  - 장학금 상담 기회
+neededCanon:
+  - 도현은 가정 형편 때문에 대학 진학을 망설인다.
+  - 연우는 도현의 상황을 알고 있다.
