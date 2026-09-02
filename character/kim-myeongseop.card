@@ -3,13 +3,30 @@ id: kim-myeongseop
 name: 김명섭
 profile: profile/kim-myeongseop.png
 role: supporting
-attributes: {}
-tags: []
-traits: []
+attributes:
+  직책: 방송부 담당 교사
+aliases:
+  - 명섭
+tags:
+  - 교사
+  - 방송부
+traits:
+  - 방송부 예산과 이용률을 검토한다
+  - 방송부를 보호하려 하지만 학교 규정을 따라야 한다
 description:
   - 국어교사이자 방송부 고문. 아이들을 지켜보는 유일한 어른.
 voice: []
-desire: []
-relations: []
-arc: []
+desire:
+  - 학교 규정 안에서 방송부의 운영 가능성을 확인한다
+relations:
+  - target: seo-jina
+    type: 방송부 담당 교사
+  - target: han-yujeong
+    type: 방송부 담당 교사
+  - target: lee-sugyeong
+    type: 학생회와 방송부 사안을 협의하는 교사
+arc:
+  - stage: 존속 판정
+    summary: 수경이 제출한 자료와 함께 방송부 존속을 승인받는다
+    sceneRef: 31-scene-8-3
 recentDialogues: []

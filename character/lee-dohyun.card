@@ -3,13 +3,36 @@ id: lee-dohyun
 name: 이도현
 profile: profile/lee-dohyun.png
 role: main
-attributes: {}
-tags: []
-traits: []
+attributes:
+  아르바이트: 방과 후 편의점에서 일하며 야간 근무도 한다
+  기술: 전자기기 수리에 익숙하다
+  진학: 가정 형편 때문에 대학 진학을 망설이며, 야간 과정과 장학 제도를 알아보고 원서를 내기로 한다
+aliases:
+  - 도현
+tags:
+  - 방송부 기술 지원
+  - 편의점 아르바이트
+traits:
+  - 시간을 돈처럼 아껴 쓴다
+  - 진학과 생계 사이에서 갈등한다
 description:
   - 2학년. 말수 적은 낙제생. 오토바이 정비에 재능이 있고 자퇴를 생각한다.
 voice: []
-desire: []
-relations: []
-arc: []
+desire:
+  - 생계를 계속 병행하면서 대학 진학을 시작할 선택을 한다
+relations:
+  - target: park-yeonwoo
+    type: 친구
+  - target: seo-jina
+    type: 익명 사연자와 익명 DJ로 관계를 맺다가 서로의 정체를 안다
+arc:
+  - stage: 익명 사연
+    summary: 진아의 답을 기다려 매일 사연을 보냈다고 인정한다
+    sceneRef: 20-scene-5-4
+  - stage: 정체 공개
+    summary: 진아가 익명 DJ임을 안다
+    sceneRef: 16-scene-4-4
+  - stage: 진학 선택
+    summary: 야간 과정과 장학 제도를 알아보고 원서를 내겠다고 말한다
+    sceneRef: 30-scene-8-2
 recentDialogues: []

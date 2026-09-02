@@ -1,0 +1,15 @@
+type: location
+id: broadcast-room
+name: 방송실
+description:
+  - 방송부가 방송과 사연 접수·보관 업무를 하는 장소
+characterIds:
+  - seo-jina
+  - han-yujeong
+  - kim-myeongseop
+  - lee-dohyun
+tags:
+  - 방송부
+  - 사연함
+senses: []
+locationKind: place

@@ -1,0 +1,14 @@
+type: location
+id: convenience-store
+name: 편의점
+description:
+  - 진아가 도현의 아르바이트 현실을 처음 엿보는 장소
+characterIds:
+  - lee-dohyun
+  - park-yeonwoo
+  - seo-jina
+tags:
+  - 아르바이트
+time: 방과 후 저녁
+senses: []
+locationKind: place

@@ -3,13 +3,23 @@ id: park-yeonwoo
 name: 박연우
 profile: profile/park-yeonwoo.png
 role: supporting
-attributes: {}
+attributes:
+  도현과의 관계: 도현의 친구
+  도움: 도현의 편의점 근무를 대신 도와주기도 한다
+aliases:
+  - 연우
 tags: []
-traits: []
+traits:
+  - 도현의 상황을 알고 있다
+  - 도현을 대신해 결정하지 않으려 한다
 description:
   - 학생회장. 진아의 공식적인 라이벌이자 삼각관계의 한 축.
 voice: []
 desire: []
-relations: []
+relations:
+  - target: lee-dohyun
+    type: 친구
+  - target: seo-jina
+    type: 도현과 진아에게 우산을 건네고 먼저 떠난다
 arc: []
 recentDialogues: []

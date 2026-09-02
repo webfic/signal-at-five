@@ -3,13 +3,34 @@ id: lee-sugyeong
 name: 이수경
 profile: profile/lee-sugyeong.png
 role: supporting
-attributes: {}
-tags: []
-traits: []
+attributes:
+  학생회 역할: 홍보 담당이며 행사 승인 권한을 가진다
+  대응 역할: 학생회 소문 대응을 맡는다
+  존속 이후: 학생회 협력 창구가 된다
+aliases:
+  - 수경
+tags:
+  - 학생회
+traits:
+  - 학교 행사와 학생회 신뢰를 지키려 한다
+  - 방송부 지원 조건으로 DJ 신원 공개를 요구한다
 description:
   - 도현의 누나. 집안 사정을 쥐고 있다.
 voice: []
-desire: []
-relations: []
-arc: []
+desire:
+  - 학교 행사와 학생회 신뢰를 지키려 한다
+relations:
+  - target: seo-jina
+    type: 학생회 행사 승인 권한을 가진 학생회 담당자
+  - target: han-yujeong
+    type: 학생회 홍보 자료와 사연 파일 유출 경위에 연결된다
+  - target: kim-myeongseop
+    type: 방송부 사안을 협의한다
+arc:
+  - stage: 유출 사건
+    summary: 유출 피해 학생들의 익명 의견서를 모아 진아에게 공동 대응을 제안한다
+    sceneRef: 25-scene-7-1
+  - stage: 존속 판정
+    summary: 학생회 공식 자료로 피해자 보호 규칙과 청취자 의견서를 제출한다
+    sceneRef: 31-scene-8-3
 recentDialogues: []
