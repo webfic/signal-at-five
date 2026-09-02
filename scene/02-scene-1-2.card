@@ -7,6 +7,11 @@ characters:
   - park-yeonwoo
 location: 점심시간 교실과 방송실
 targetWordCount: 15000
+grounding:
+  incident: 서진아가 라디오 방송에서 이도현의 익명 사연을 처음 읽고 답했다.
+  place: 학교 방송실과 방송실 밖 복도.
+  relation: 박연우는 이도현의 친구이며, 서진아는 이도현의 사연을 방송에서 읽는 학교 라디오 진행자다.
+  time: 학기 중 평일 점심시간 직후 오후.
 purpose: 진아가 도현의 사연을 읽고 익명 청취자에게 처음 답한다.
 conflict: 진아는 너무 개인적인 사연을 방송해도 될지 망설인다.
 twist: 도현은 자신의 사연이 읽힌 직후 방송실 방향을 바라본다.

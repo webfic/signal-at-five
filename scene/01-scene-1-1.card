@@ -7,6 +7,11 @@ characters:
   - kim-myeongseop
 location: 3월 개학일 방송실
 targetWordCount: 15000
+grounding:
+  incident: 서진아가 새 학기 첫 점심방송의 DJ를 맡고, 한유정이 비어 있던 익명 사연함에서 첫 사연 한 장을 발견한다.
+  place: 학교 방송실과 방송실 앞 복도에 놓인 익명 사연함.
+  relation: 서진아와 한유정은 방송부원이고, 김명섭은 방송부 예산을 검토하는 담당 교사다.
+  time: 새 학기 첫날 점심시간의 봄.
 purpose: 진아가 새 학기 점심방송 DJ가 되고 방송부의 낮은 이용률 문제를 확인한다.
 conflict: 진아는 방송을 하고 싶지만 김명섭은 청취자가 없는 방송은 예산 낭비라고 말한다.
 twist: 유정이 사연함에서 이름 없는 첫 사연을 발견한다.
