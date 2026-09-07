@@ -1,0 +1,326 @@
+{
+  "sceneStem": "26-scene-7-2",
+  "bodyHash": "sha256:1d0b0cbbe3049b1581c5c1d906ac33460bb69b8908f81b715f4f79d23e3e8a7a",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "lee-dohyun",
+      "text": "여기서 뭐 해."
+    },
+    {
+      "index": 2,
+      "speaker": "seo-jina",
+      "text": "끝나는 시간 맞춰 왔어."
+    },
+    {
+      "index": 3,
+      "speaker": "lee-dohyun",
+      "text": "무슨 일인데."
+    },
+    {
+      "index": 4,
+      "speaker": "seo-jina",
+      "text": "다음 주가 접수일이잖아."
+    },
+    {
+      "index": 5,
+      "speaker": "seo-jina",
+      "text": "신청 안 했다고 들었어."
+    },
+    {
+      "index": 6,
+      "speaker": "lee-dohyun",
+      "text": "누가 그랬는데."
+    },
+    {
+      "index": 7,
+      "speaker": "seo-jina",
+      "text": "그게 중요한 게 아니잖아."
+    },
+    {
+      "index": 8,
+      "speaker": "lee-dohyun",
+      "text": "나한텐 중요하지."
+    },
+    {
+      "index": 9,
+      "speaker": "seo-jina",
+      "text": "도현아."
+    },
+    {
+      "index": 10,
+      "speaker": "seo-jina",
+      "text": "진학 상담 생각해 본다고 했잖아. 장학 제도도 봤고, 야간 과정도 알아봤고. 그런데 신청을 안 했다는 게 무슨 뜻이야."
+    },
+    {
+      "index": 11,
+      "speaker": "lee-dohyun",
+      "text": "지금은 그럴 때 아니야."
+    },
+    {
+      "index": 12,
+      "speaker": "seo-jina",
+      "text": "그럼 언제인데."
+    },
+    {
+      "index": 13,
+      "speaker": "seo-jina",
+      "text": "다음 주가 접수일인데 언제까지 지금이 아니라고 할 건데."
+    },
+    {
+      "index": 14,
+      "speaker": "lee-dohyun",
+      "text": "진아야."
+    },
+    {
+      "index": 15,
+      "speaker": "seo-jina",
+      "text": "아니, 말해 봐. 이번에도 그냥 일만 늘리고, 돈이 모자라니까 못 한다고 하고, 그러다 접수일 지나가면 끝이잖아."
+    },
+    {
+      "index": 16,
+      "speaker": "lee-dohyun",
+      "text": "끝이라고 누가 그랬어."
+    },
+    {
+      "index": 17,
+      "speaker": "seo-jina",
+      "text": "신청을 안 했으면 끝이지."
+    },
+    {
+      "index": 18,
+      "speaker": "lee-dohyun",
+      "text": "아직 접수일 안 지났어."
+    },
+    {
+      "index": 19,
+      "speaker": "seo-jina",
+      "text": "그런데 왜 아무것도 안 해."
+    },
+    {
+      "index": 20,
+      "speaker": "seo-jina",
+      "text": "왜 계속 아무것도 안 하려고 하냐고."
+    },
+    {
+      "index": 21,
+      "speaker": "lee-dohyun",
+      "text": "내가 아무것도 안 한다고 했어?"
+    },
+    {
+      "index": 22,
+      "speaker": "lee-dohyun",
+      "text": "상담도 봤고, 안내문도 봤고, 돈 계산도 했어. 그걸 네가 다 아는 것처럼 말하지 마."
+    },
+    {
+      "index": 23,
+      "speaker": "seo-jina",
+      "text": "나는 네가—"
+    },
+    {
+      "index": 24,
+      "speaker": "lee-dohyun",
+      "text": "네가 뭘 알아."
+    },
+    {
+      "index": 25,
+      "speaker": "lee-dohyun",
+      "text": "내가 원서 한 장 안 냈다고 아무것도 안 하는 사람 되는 거 아니야. 네가 정리해 준 종이 들고, 내가 언제 뭘 해야 하는지 설명 듣는 것도 이제 지겨워."
+    },
+    {
+      "index": 26,
+      "speaker": "seo-jina",
+      "text": "설명하려던 게 아니었어."
+    },
+    {
+      "index": 27,
+      "speaker": "lee-dohyun",
+      "text": "그럼 왜 여기까지 왔는데."
+    },
+    {
+      "index": 28,
+      "speaker": "seo-jina",
+      "text": "네가 포기한 줄 알아서."
+    },
+    {
+      "index": 29,
+      "speaker": "lee-dohyun",
+      "text": "포기 안 했어."
+    },
+    {
+      "index": 30,
+      "speaker": "seo-jina",
+      "text": "그럼 말했어야지."
+    },
+    {
+      "index": 31,
+      "speaker": "lee-dohyun",
+      "text": "내가 매번 너한테 말해야 돼?"
+    },
+    {
+      "index": 32,
+      "speaker": "park-yeonwoo",
+      "text": "둘 다 그만해."
+    },
+    {
+      "index": 33,
+      "speaker": "lee-dohyun",
+      "text": "너 왜 여기 있어."
+    },
+    {
+      "index": 34,
+      "speaker": "park-yeonwoo",
+      "text": "근무 교대 얘기하려고 왔어."
+    },
+    {
+      "index": 35,
+      "speaker": "park-yeonwoo",
+      "text": "진아야, 너 지금 오해하고 있어."
+    },
+    {
+      "index": 36,
+      "speaker": "park-yeonwoo",
+      "text": "도현이 근무 늘린 거, 빚 때문 아니야."
+    },
+    {
+      "index": 37,
+      "speaker": "lee-dohyun",
+      "text": "연우야."
+    },
+    {
+      "index": 38,
+      "speaker": "park-yeonwoo",
+      "text": "이번 학기 생활비가 비는 기간이 생겼어. 그거 메우려고 근무 더 잡은 거야."
+    },
+    {
+      "index": 39,
+      "speaker": "lee-dohyun",
+      "text": "내 얘기 하지 말라고 했잖아."
+    },
+    {
+      "index": 40,
+      "speaker": "park-yeonwoo",
+      "text": "근데 지금 빚 때문에 학교도 접는 사람처럼 몰아가고 있잖아."
+    },
+    {
+      "index": 41,
+      "speaker": "seo-jina",
+      "text": "그렇게 말한 적 없어."
+    },
+    {
+      "index": 42,
+      "speaker": "park-yeonwoo",
+      "text": "‘왜 아무것도 안 하냐’고 했지. ‘일만 늘리고 접수일 지나가면 끝’이라고도 했고."
+    },
+    {
+      "index": 43,
+      "speaker": "park-yeonwoo",
+      "text": "내가 말할 일 아니었어."
+    },
+    {
+      "index": 44,
+      "speaker": "lee-dohyun",
+      "text": "그건 맞아."
+    },
+    {
+      "index": 45,
+      "speaker": "park-yeonwoo",
+      "text": "그래서 지금까지 안 말했어. 네가 알아서 말할 때까지."
+    },
+    {
+      "index": 46,
+      "speaker": "park-yeonwoo",
+      "text": "근데 도현이 돈 벌면 무조건 원서 포기하는 거라고 생각한 건 네 쪽이야. 생활비가 비면 당장 이번 달부터 버텨야 하니까 근무를 잡은 거고."
+    },
+    {
+      "index": 47,
+      "speaker": "seo-jina",
+      "text": "빚 갚느라 원서를 접는 게 아니라."
+    },
+    {
+      "index": 48,
+      "speaker": "seo-jina",
+      "text": "생활비가 비어서, 그걸 먼저 메우는 거고."
+    },
+    {
+      "index": 49,
+      "speaker": "lee-dohyun",
+      "text": "그것도 네가 정리할 말은 아닌데."
+    },
+    {
+      "index": 50,
+      "speaker": "seo-jina",
+      "text": "내가 네가 아무것도 안 한다고 말한 거, 그건 틀렸어."
+    },
+    {
+      "index": 51,
+      "speaker": "seo-jina",
+      "text": "그리고 원서를 안 낸다고 끝이라고 한 것도."
+    },
+    {
+      "index": 52,
+      "speaker": "lee-dohyun",
+      "text": "진아야."
+    },
+    {
+      "index": 53,
+      "speaker": "seo-jina",
+      "text": "아직 안 냈다고 했지, 안 내겠다고 한 건 아니잖아."
+    },
+    {
+      "index": 54,
+      "speaker": "lee-dohyun",
+      "text": "그 말도 네가 대신 정리하지 마."
+    },
+    {
+      "index": 55,
+      "speaker": "seo-jina",
+      "text": "답하라고 한 거 아니야."
+    },
+    {
+      "index": 56,
+      "speaker": "park-yeonwoo",
+      "text": "도현아, 매장 문 잠그기 전에 들어가야 하면 말해."
+    },
+    {
+      "index": 57,
+      "speaker": "seo-jina",
+      "text": "나는 네가 접수 안 한 이유를 들으면, 내가 뭘 해야 할지 알 수 있을 거라고 생각했어."
+    },
+    {
+      "index": 58,
+      "speaker": "lee-dohyun",
+      "text": "네가 할 건 없어."
+    },
+    {
+      "index": 59,
+      "speaker": "lee-dohyun",
+      "text": "아는 사람이 왜 여기서 기다려."
+    },
+    {
+      "index": 60,
+      "speaker": "seo-jina",
+      "text": "모르겠어서 왔어."
+    },
+    {
+      "index": 61,
+      "speaker": "lee-dohyun",
+      "text": "원서 안 내겠다고 한 적 없어."
+    },
+    {
+      "index": 62,
+      "speaker": "lee-dohyun",
+      "text": "아직 계산하는 중이야."
+    },
+    {
+      "index": 63,
+      "speaker": "lee-dohyun",
+      "text": "그래서 지금 대답 못 해."
+    },
+    {
+      "index": 64,
+      "speaker": "seo-jina",
+      "text": "알겠어."
+    }
+  ]
+}

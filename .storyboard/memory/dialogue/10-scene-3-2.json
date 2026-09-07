@@ -1,0 +1,286 @@
+{
+  "sceneStem": "10-scene-3-2",
+  "bodyHash": "sha256:599a4fa3069b85bafb0d113cad336d4d9fe8c05b5fc93de66b7c3816a7c4db9d",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "park-yeonwoo",
+      "text": "우산 없어?"
+    },
+    {
+      "index": 2,
+      "speaker": "seo-jina",
+      "text": "응. 아침에는 안 왔잖아."
+    },
+    {
+      "index": 3,
+      "speaker": "park-yeonwoo",
+      "text": "그러니까 안 챙긴 거지."
+    },
+    {
+      "index": 4,
+      "speaker": "park-yeonwoo",
+      "text": "도현아, 이거."
+    },
+    {
+      "index": 5,
+      "speaker": "park-yeonwoo",
+      "text": "진아 우산 없대. 정류장까지 같이 가."
+    },
+    {
+      "index": 6,
+      "speaker": "seo-jina",
+      "text": "연우야, 너는?"
+    },
+    {
+      "index": 7,
+      "speaker": "park-yeonwoo",
+      "text": "나는 좀 급해. 우산 하나 더 있어."
+    },
+    {
+      "index": 8,
+      "speaker": "seo-jina",
+      "text": "그럼 그거 쓰고 가면 되잖아."
+    },
+    {
+      "index": 9,
+      "speaker": "park-yeonwoo",
+      "text": "그건 내가 써야 돼."
+    },
+    {
+      "index": 10,
+      "speaker": "park-yeonwoo",
+      "text": "너 어차피 이쪽이잖아."
+    },
+    {
+      "index": 11,
+      "speaker": "lee-dohyun",
+      "text": "누가 그래."
+    },
+    {
+      "index": 12,
+      "speaker": "park-yeonwoo",
+      "text": "정류장 말고 지금 갈 데 있어?"
+    },
+    {
+      "index": 13,
+      "speaker": "park-yeonwoo",
+      "text": "진아는 비 맞으면 내일 방송 못 한다고 할 것 같고."
+    },
+    {
+      "index": 14,
+      "speaker": "seo-jina",
+      "text": "내가 그런 말 한 적 없거든."
+    },
+    {
+      "index": 15,
+      "speaker": "park-yeonwoo",
+      "text": "말 안 해도 얼굴에 써 있어."
+    },
+    {
+      "index": 16,
+      "speaker": "park-yeonwoo",
+      "text": "둘이 가. 나 진짜 간다."
+    },
+    {
+      "index": 17,
+      "speaker": "seo-jina",
+      "text": "박연우."
+    },
+    {
+      "index": 18,
+      "speaker": "lee-dohyun",
+      "text": "정류장까지만 가자."
+    },
+    {
+      "index": 19,
+      "speaker": "seo-jina",
+      "text": "너도 버스 타?"
+    },
+    {
+      "index": 20,
+      "speaker": "lee-dohyun",
+      "text": "아니. 근처까지만."
+    },
+    {
+      "index": 21,
+      "speaker": "seo-jina",
+      "text": "그래도 괜찮아?"
+    },
+    {
+      "index": 22,
+      "speaker": "lee-dohyun",
+      "text": "지금 여기 계속 서 있을 거야?"
+    },
+    {
+      "index": 23,
+      "speaker": "seo-jina",
+      "text": "방송은 잘 듣고 있어?"
+    },
+    {
+      "index": 24,
+      "speaker": "lee-dohyun",
+      "text": "3반 스피커, 고쳤더라."
+    },
+    {
+      "index": 25,
+      "speaker": "seo-jina",
+      "text": "그거 들었어?"
+    },
+    {
+      "index": 26,
+      "speaker": "seo-jina",
+      "text": "그냥 메모였는데."
+    },
+    {
+      "index": 27,
+      "speaker": "lee-dohyun",
+      "text": "손등에도 적었잖아."
+    },
+    {
+      "index": 28,
+      "speaker": "seo-jina",
+      "text": "그걸 기억해?"
+    },
+    {
+      "index": 29,
+      "speaker": "lee-dohyun",
+      "text": "그날 종이 주웠으니까."
+    },
+    {
+      "index": 30,
+      "speaker": "seo-jina",
+      "text": "그날은 정신없었는데."
+    },
+    {
+      "index": 31,
+      "speaker": "seo-jina",
+      "text": "3반은 오늘 괜찮았어. 잡음도 안 났고."
+    },
+    {
+      "index": 32,
+      "speaker": "lee-dohyun",
+      "text": "다행이네."
+    },
+    {
+      "index": 33,
+      "speaker": "seo-jina",
+      "text": "도현이가 봐줘서."
+    },
+    {
+      "index": 34,
+      "speaker": "lee-dohyun",
+      "text": "내가 본 건 스피커 선뿐이야."
+    },
+    {
+      "index": 35,
+      "speaker": "seo-jina",
+      "text": "그래도."
+    },
+    {
+      "index": 36,
+      "speaker": "lee-dohyun",
+      "text": "나 여기서 가야 돼."
+    },
+    {
+      "index": 37,
+      "speaker": "seo-jina",
+      "text": "정류장까지 간다며."
+    },
+    {
+      "index": 38,
+      "speaker": "lee-dohyun",
+      "text": "여기서 반대쪽으로 가야 해."
+    },
+    {
+      "index": 39,
+      "speaker": "lee-dohyun",
+      "text": "오늘 근무가 일러."
+    },
+    {
+      "index": 40,
+      "speaker": "seo-jina",
+      "text": "그럼 너 우산 들고 가야지."
+    },
+    {
+      "index": 41,
+      "speaker": "seo-jina",
+      "text": "연우 우산이잖아."
+    },
+    {
+      "index": 42,
+      "speaker": "lee-dohyun",
+      "text": "비 그칠 때까지 써."
+    },
+    {
+      "index": 43,
+      "speaker": "seo-jina",
+      "text": "도현이는?"
+    },
+    {
+      "index": 44,
+      "speaker": "lee-dohyun",
+      "text": "뛰면 돼."
+    },
+    {
+      "index": 45,
+      "speaker": "seo-jina",
+      "text": "이 비에?"
+    },
+    {
+      "index": 46,
+      "speaker": "lee-dohyun",
+      "text": "가까워."
+    },
+    {
+      "index": 47,
+      "speaker": "seo-jina",
+      "text": "아니, 이걸 내가 어떻게 돌려줘."
+    },
+    {
+      "index": 48,
+      "speaker": "lee-dohyun",
+      "text": "방송부 문 앞에 두면 가져갈게."
+    },
+    {
+      "index": 49,
+      "speaker": "seo-jina",
+      "text": "문 앞에 그냥 두라고?"
+    },
+    {
+      "index": 50,
+      "speaker": "seo-jina",
+      "text": "누가 가져가면?"
+    },
+    {
+      "index": 51,
+      "speaker": "lee-dohyun",
+      "text": "그럼 네가 보고 있어."
+    },
+    {
+      "index": 52,
+      "speaker": "seo-jina",
+      "text": "내가 계속 방송부 문 앞에 있을 수는 없잖아."
+    },
+    {
+      "index": 53,
+      "speaker": "lee-dohyun",
+      "text": "그러면 내가 갈 때 가져가면 되지."
+    },
+    {
+      "index": 54,
+      "speaker": "seo-jina",
+      "text": "언제 가는데?"
+    },
+    {
+      "index": 55,
+      "speaker": "lee-dohyun",
+      "text": "비 맞지 말고 가."
+    },
+    {
+      "index": 56,
+      "speaker": "seo-jina",
+      "text": "도현아."
+    }
+  ]
+}

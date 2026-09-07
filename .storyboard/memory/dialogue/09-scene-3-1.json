@@ -1,0 +1,391 @@
+{
+  "sceneStem": "09-scene-3-1",
+  "bodyHash": "sha256:98a3eafa92e1ae0c71adf46f4dd9db1a49bb6e5309d0b37fcf60ede9ccfde03e",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "seo-jina",
+      "text": "들어오세요."
+    },
+    {
+      "index": 2,
+      "speaker": "kim-myeongseop",
+      "text": "운영 심사 공문이 왔다."
+    },
+    {
+      "index": 3,
+      "speaker": "kim-myeongseop",
+      "text": "방송부가 폐부 후보 세 곳에 들어갔다."
+    },
+    {
+      "index": 4,
+      "speaker": "han-yujeong",
+      "text": "세 곳이요?"
+    },
+    {
+      "index": 5,
+      "speaker": "kim-myeongseop",
+      "text": "그래. 이용률이 낮고 예산 사용 근거가 약한 동아리부터 검토한다."
+    },
+    {
+      "index": 6,
+      "speaker": "seo-jina",
+      "text": "저희는 점심방송도 했고, 축제 방송도 했습니다."
+    },
+    {
+      "index": 7,
+      "speaker": "kim-myeongseop",
+      "text": "그건 알고 있다. 그래서 바로 폐부로 처리된 건 아니다."
+    },
+    {
+      "index": 8,
+      "speaker": "kim-myeongseop",
+      "text": "다음 학기까지 이용률 자료와 자율 수익 계획을 제출해야 한다. 하나라도 빠지면 폐부 절차로 넘어간다."
+    },
+    {
+      "index": 9,
+      "speaker": "han-yujeong",
+      "text": "자율 수익이요?"
+    },
+    {
+      "index": 10,
+      "speaker": "han-yujeong",
+      "text": "광고를 받으라는 뜻입니까?"
+    },
+    {
+      "index": 11,
+      "speaker": "kim-myeongseop",
+      "text": "학교 규정 안에서 가능한 방법을 제안하라는 뜻이다. 외부 업체 광고는 안 된다. 학생회 행사 지원이나 교내 프로그램 연계처럼, 방송부가 계속 운영될 이유를 숫자와 계획으로 보여야 한다."
+    },
+    {
+      "index": 12,
+      "speaker": "seo-jina",
+      "text": "이만큼 들어왔습니다."
+    },
+    {
+      "index": 13,
+      "speaker": "seo-jina",
+      "text": "축제 때 받은 겁니다."
+    },
+    {
+      "index": 14,
+      "speaker": "seo-jina",
+      "text": "네. 읽은 것도 있고, 이름이나 장소가 드러날 수 있어서 보류한 것도 있습니다. 신청곡은 따로 뺐고요."
+    },
+    {
+      "index": 15,
+      "speaker": "kim-myeongseop",
+      "text": "하루치 숫자로는 근거가 부족하다."
+    },
+    {
+      "index": 16,
+      "speaker": "kim-myeongseop",
+      "text": "축제는 사람이 모이는 날이다. 그날 사연이 많이 들어온 건 의미가 있다. 하지만 운영 심사에서는 평소에도 방송을 찾는지, 방송부가 그걸 어떻게 관리하는지를 본다."
+    },
+    {
+      "index": 17,
+      "speaker": "han-yujeong",
+      "text": "그럼 이걸 보여주면 돼요."
+    },
+    {
+      "index": 18,
+      "speaker": "han-yujeong",
+      "text": "축제 사연 중에 무대 소개나 신청곡 말고, 이런 게 많았어요. 이름을 못 쓰는 말이요."
+    },
+    {
+      "index": 19,
+      "speaker": "han-yujeong",
+      "text": "누구한테 미안한데 직접 말할 수 없다는 사연, 같은 반인데 말 걸기 어렵다는 사연, 집에서는 못 하는 말을 학교에서만 적는 사연이요. 방송으로 읽으려면 지워야 하는 부분도 많았고요."
+    },
+    {
+      "index": 20,
+      "speaker": "han-yujeong",
+      "text": "이건 원본이고, 이건 방송용 문안이에요. 원본에는 반이랑 동아리 이름이 있었는데 방송용에는 뺐어요."
+    },
+    {
+      "index": 21,
+      "speaker": "kim-myeongseop",
+      "text": "그 기준은 지금도 지키고 있나?"
+    },
+    {
+      "index": 22,
+      "speaker": "han-yujeong",
+      "text": "네. 진아가 읽을 문장과 원본은 분리해요. 읽지 못한 사연도 보류 이유를 적고요."
+    },
+    {
+      "index": 23,
+      "speaker": "han-yujeong",
+      "text": "이건 그냥 축제 날 쌓인 종이가 아니에요. 익명이라서 들어온 사연들이에요. 교실에서 말 못 하는 애들이 방송실에 넣은 거고요."
+    },
+    {
+      "index": 24,
+      "speaker": "han-yujeong",
+      "text": "여름 공개 방송 프로젝트를 하면 어떨까요?"
+    },
+    {
+      "index": 25,
+      "speaker": "kim-myeongseop",
+      "text": "공개 방송?"
+    },
+    {
+      "index": 26,
+      "speaker": "han-yujeong",
+      "text": "관객 앞에서 익명 사연을 다루는 거예요. 축제처럼 한 번만 하는 게 아니라, 여름방학 전까지 사연을 받고 방송부가 정리해서 공개 방송을 여는 식으로요."
+    },
+    {
+      "index": 27,
+      "speaker": "kim-myeongseop",
+      "text": "무대에서 사연을 읽겠다는 건가?"
+    },
+    {
+      "index": 28,
+      "speaker": "han-yujeong",
+      "text": "네. 그런데 사연자를 찾는 방송은 아니고요. 이름 없는 사연이 어떻게 방송용 문장이 되는지까지 보여주는 방송이요. 사연은 받고, 분류하고, 읽을 수 없는 건 보류하고, 읽는 건 기준대로 읽는다고요."
+    },
+    {
+      "index": 29,
+      "speaker": "han-yujeong",
+      "text": "교실 청취율도 다시 조사할 수 있어요. 공개 방송 전에는 점심방송으로 사연을 소개하고, 방송 뒤에는 반응을 기록하면 돼요. 공개 방송 날에는 관객 수, 사연 접수 수, 방송 참여 수도 따로 적고요."
+    },
+    {
+      "index": 30,
+      "speaker": "kim-myeongseop",
+      "text": "관객 앞에서 익명 사연을 다루려면 보호 기준이 필요하다."
+    },
+    {
+      "index": 31,
+      "speaker": "han-yujeong",
+      "text": "어떤 기준이요?"
+    },
+    {
+      "index": 32,
+      "speaker": "kim-myeongseop",
+      "text": "누가 썼는지 추측할 수 있는 정보가 나가면 안 된다. 반, 이름, 구체적인 장소, 시간, 관계를 특정할 수 있는 내용도 포함된다. 공개 행사면 듣는 사람이 더 많다. 웃음거리나 확인 놀이가 되면 안 된다."
+    },
+    {
+      "index": 33,
+      "speaker": "seo-jina",
+      "text": "그럼 원본은 파일에 넣지 않겠습니다."
+    },
+    {
+      "index": 34,
+      "speaker": "seo-jina",
+      "text": "사연은 방송용 문안만 파일로 보관하겠습니다. 원본은 유정이랑 제가 분류하고, 방송할 문장을 만든 뒤에는 폐기하겠습니다."
+    },
+    {
+      "index": 35,
+      "speaker": "han-yujeong",
+      "text": "보류한 원본도요?"
+    },
+    {
+      "index": 36,
+      "speaker": "seo-jina",
+      "text": "방송 뒤에 폐기할게. 보류 사유만 남기고, 원본은 남기지 않겠습니다."
+    },
+    {
+      "index": 37,
+      "speaker": "han-yujeong",
+      "text": "사연자가 나중에 다시 확인하고 싶어 하면?"
+    },
+    {
+      "index": 38,
+      "speaker": "seo-jina",
+      "text": "확인할 수 없다고 처음부터 안내하겠습니다. 사연을 넣으면 원본은 방송 뒤에 폐기된다고요."
+    },
+    {
+      "index": 39,
+      "speaker": "han-yujeong",
+      "text": "방송용 문안에도 원래 표현을 그대로 옮기지 않는다고 쓰자. 특정될 수 있는 말은 바꾸거나 빼고."
+    },
+    {
+      "index": 40,
+      "speaker": "kim-myeongseop",
+      "text": "그리고 사연을 받는 사람이 원본을 혼자 보지 않게 하자."
+    },
+    {
+      "index": 41,
+      "speaker": "kim-myeongseop",
+      "text": "그건 반드시 넣어라."
+    },
+    {
+      "index": 42,
+      "speaker": "seo-jina",
+      "text": "접근 권한도 정하겠습니다."
+    },
+    {
+      "index": 43,
+      "speaker": "kim-myeongseop",
+      "text": "방송부원 둘로 제한해라."
+    },
+    {
+      "index": 44,
+      "speaker": "kim-myeongseop",
+      "text": "사연 원본과 방송용 문안을 다루는 사람은 둘만이다. 누가 언제 열었는지 기록하고, 열쇠도 그 둘만 관리해라. 다른 부원이 생기더라도 바로 접근하게 하면 안 된다."
+    },
+    {
+      "index": 45,
+      "speaker": "han-yujeong",
+      "text": "저랑 진아 둘이요?"
+    },
+    {
+      "index": 46,
+      "speaker": "kim-myeongseop",
+      "text": "그래. 담당 교사는 필요할 때만 확인하겠다. 내가 사연 내용을 관리하는 사람이 되는 것도 맞지 않다."
+    },
+    {
+      "index": 47,
+      "speaker": "han-yujeong",
+      "text": "공개 방송은 사연 읽는 순서도 정해야 해. 누가 누군지 찾게 만드는 사연은 안 읽고, 답을 강요하는 사연도 빼고."
+    },
+    {
+      "index": 48,
+      "speaker": "seo-jina",
+      "text": "받는 사람 이름도 넣지 않을게요. ‘누구에게’도 특정될 수 있으니까요."
+    },
+    {
+      "index": 49,
+      "speaker": "kim-myeongseop",
+      "text": "여기에 폐기 확인도 남겨라. 날짜와 처리한 사람 이름."
+    },
+    {
+      "index": 50,
+      "speaker": "kim-myeongseop",
+      "text": "그리고 여름 공개 방송 프로젝트는 계획서로 만들어 와라. 이용률 조사 방식, 사연 관리 기준, 예상 참여 인원, 자율 수익 방안까지."
+    },
+    {
+      "index": 51,
+      "speaker": "han-yujeong",
+      "text": "자율 수익은 학생회 행사 진행 지원으로 적어 볼게요. 축제처럼 진행을 맡으면 운영비 일부를 받을 수 있는지 확인하고요."
+    },
+    {
+      "index": 52,
+      "speaker": "kim-myeongseop",
+      "text": "학생회가 가능하다고 답하기 전에는 계획에 확정처럼 쓰지 마라. 협의 예정으로 적어."
+    },
+    {
+      "index": 53,
+      "speaker": "han-yujeong",
+      "text": "알겠어요."
+    },
+    {
+      "index": 54,
+      "speaker": "kim-myeongseop",
+      "text": "내일까지는 아니다. 하지만 늦게 시작하면 자료가 부족해진다. 오늘부터 기록을 남겨라."
+    },
+    {
+      "index": 55,
+      "speaker": "seo-jina",
+      "text": "계획서 작성해서 보여드리겠습니다."
+    },
+    {
+      "index": 56,
+      "speaker": "kim-myeongseop",
+      "text": "초안부터 가져와라. 가능하다고 말하기 전에 규정부터 확인하겠다."
+    },
+    {
+      "index": 57,
+      "speaker": "kim-myeongseop",
+      "text": "방송부를 살리고 싶으면, 사연을 많이 읽는 것보다 안전하게 다뤘다는 걸 먼저 보여야 한다."
+    },
+    {
+      "index": 58,
+      "speaker": "seo-jina",
+      "text": "무서워."
+    },
+    {
+      "index": 59,
+      "speaker": "seo-jina",
+      "text": "계획서를 낸다고 진짜 되는 것도 아니잖아. 숫자가 안 나오면 끝나는 거고."
+    },
+    {
+      "index": 60,
+      "speaker": "han-yujeong",
+      "text": "그래도 지금 끝난 건 아니야."
+    },
+    {
+      "index": 61,
+      "speaker": "seo-jina",
+      "text": "내가 방송을 계속해도 되는지, 그걸 계속 증명해야 한다는 거잖아."
+    },
+    {
+      "index": 62,
+      "speaker": "han-yujeong",
+      "text": "나도 이거 망하면 곤란해. 내가 사연 관리한다고 다들 믿고 넣은 건데, 한 번이라도 새면 끝이야."
+    },
+    {
+      "index": 63,
+      "speaker": "han-yujeong",
+      "text": "그래서 규칙부터 만들자고 한 거야. 네가 혼자 마이크 앞에 서게 두기 싫어서."
+    },
+    {
+      "index": 64,
+      "speaker": "han-yujeong",
+      "text": "오늘 방송은 어떻게 할 거야?"
+    },
+    {
+      "index": 65,
+      "speaker": "seo-jina",
+      "text": "사연은 안 읽을래."
+    },
+    {
+      "index": 66,
+      "speaker": "han-yujeong",
+      "text": "그럼 뭐라고 할 건데?"
+    },
+    {
+      "index": 67,
+      "speaker": "seo-jina",
+      "text": "방송부가 계속 여기 있다고 말할 거야."
+    },
+    {
+      "index": 68,
+      "speaker": "han-yujeong",
+      "text": "삼십 초 남았어."
+    },
+    {
+      "index": 69,
+      "speaker": "han-yujeong",
+      "text": "셋. 둘. 하나."
+    },
+    {
+      "index": 70,
+      "speaker": "seo-jina",
+      "text": "안녕하세요. 점심방송 ‘오후 다섯 시’입니다."
+    },
+    {
+      "index": 71,
+      "speaker": "seo-jina",
+      "text": "오늘은 사연을 읽지 않겠습니다."
+    },
+    {
+      "index": 72,
+      "speaker": "seo-jina",
+      "text": "방송부는 이번 달 운영 심사를 준비하고 있습니다. 그래서 지금까지 받은 사연과 앞으로 받을 사연을 더 안전하게 관리하는 기준을 만들고 있습니다."
+    },
+    {
+      "index": 73,
+      "speaker": "seo-jina",
+      "text": "이름을 쓰지 않아도 되는 말, 누군가에게 직접 보내지 못한 말, 방송에서만 남길 수 있는 말이 있다는 걸 저희는 알고 있습니다."
+    },
+    {
+      "index": 74,
+      "speaker": "seo-jina",
+      "text": "그래서 사연은 함부로 읽지 않겠습니다. 누군지 짐작할 수 있는 내용은 빼고, 방송하지 못하는 사연도 이유 없이 남겨 두지 않겠습니다."
+    },
+    {
+      "index": 75,
+      "speaker": "seo-jina",
+      "text": "방송부는 계속 여기 있겠습니다."
+    },
+    {
+      "index": 76,
+      "speaker": "seo-jina",
+      "text": "사연을 보내는 사람이 없어도, 사연을 읽는 날이 잠시 늦어져도, 방송실 문을 닫지 않겠습니다."
+    },
+    {
+      "index": 77,
+      "speaker": "seo-jina",
+      "text": "오늘 방송은 여기까지입니다."
+    }
+  ]
+}

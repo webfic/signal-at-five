@@ -1,0 +1,246 @@
+{
+  "sceneStem": "02-scene-1-2",
+  "bodyHash": "sha256:ff3a257f06b59a973809e84e23607b0ced7ee1c1a69629084cb266fcb7ac5afd",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "unknown",
+      "text": "이거, 오늘 읽을 거야?"
+    },
+    {
+      "index": 2,
+      "speaker": "seo-jina",
+      "text": "읽겠다고 했는데."
+    },
+    {
+      "index": 3,
+      "speaker": "seo-jina",
+      "text": "너무 개인적인 것 같아."
+    },
+    {
+      "index": 4,
+      "speaker": "unknown",
+      "text": "어느 정도인데?"
+    },
+    {
+      "index": 5,
+      "speaker": "seo-jina",
+      "text": "여기. ‘창가 맨 뒤 자리’라고 한 부분이랑, 수업 끝나면 바로 일하러 간다는 부분."
+    },
+    {
+      "index": 6,
+      "speaker": "lee-dohyun",
+      "text": "나는 요즘 수업이 끝나면 바로 일하러 가. 가방 안에는 문제집보다 근무표가 먼저 들어 있고, 밤에 집에 들어가면 내일 쓸 돈부터 계산하게 돼. 대학 원서를 내는 게 나한테도 가능한 일인지 모르겠어. 계속 일하면 지금은 버틸 수 있는데, 원서를 쓰면 그 시간을 포기해야 할 수도 있잖아. 창가 맨 뒤에 앉아서 그런 생각을 하는 사람이 있어. 답을 정해 줄 사람은 없겠지만, 그래도 누군가한테 말하고 싶었어."
+    },
+    {
+      "index": 7,
+      "speaker": "unknown",
+      "text": "이대로 읽으면 아는 애들은 짐작할 수도 있겠다."
+    },
+    {
+      "index": 8,
+      "speaker": "seo-jina",
+      "text": "그렇지?"
+    },
+    {
+      "index": 9,
+      "speaker": "unknown",
+      "text": "이름은 없어도, 반이랑 자리까지 좁혀지면 익명 아니지."
+    },
+    {
+      "index": 10,
+      "speaker": "seo-jina",
+      "text": "그럼 안 읽는 게 나을까?"
+    },
+    {
+      "index": 11,
+      "speaker": "unknown",
+      "text": "아니. 지우면 돼."
+    },
+    {
+      "index": 12,
+      "speaker": "unknown",
+      "text": "‘창가 맨 뒤’는 빼. 자리까지 말할 필요 없어."
+    },
+    {
+      "index": 13,
+      "speaker": "seo-jina",
+      "text": "‘창가 맨 뒤에 앉아서’는 ‘교실에 앉아서’로 바꿀까?"
+    },
+    {
+      "index": 14,
+      "speaker": "unknown",
+      "text": "그것도 굳이 없어도 돼. 그냥 생각을 많이 한다고 하면 되잖아."
+    },
+    {
+      "index": 15,
+      "speaker": "seo-jina",
+      "text": "수업 끝나면 바로 일하러 가는 건?"
+    },
+    {
+      "index": 16,
+      "speaker": "unknown",
+      "text": "그건 사연의 핵심이니까 남기자. 대신 근무표나 돈 계산 같은 말은 조금 덜 자세히."
+    },
+    {
+      "index": 17,
+      "speaker": "seo-jina",
+      "text": "그럼 ‘수업이 끝나면 바로 일을 해야 해서’ 정도로?"
+    },
+    {
+      "index": 18,
+      "speaker": "unknown",
+      "text": "응. 그 정도면 돼."
+    },
+    {
+      "index": 19,
+      "speaker": "unknown",
+      "text": "대학 원서 얘기도 남길 거야?"
+    },
+    {
+      "index": 20,
+      "speaker": "seo-jina",
+      "text": "그걸 빼면 왜 망설이는지 안 보이잖아."
+    },
+    {
+      "index": 21,
+      "speaker": "unknown",
+      "text": "맞아. 대신 누구한테 답을 정해 달라는 것처럼 들리진 않게 해."
+    },
+    {
+      "index": 22,
+      "speaker": "seo-jina",
+      "text": "‘답을 정해 줄 사람은 없겠지만’은?"
+    },
+    {
+      "index": 23,
+      "speaker": "unknown",
+      "text": "그건 괜찮아. 근데 뒤에 ‘누군가에게 말하고 싶었다’는 건 남겨."
+    },
+    {
+      "index": 24,
+      "speaker": "unknown",
+      "text": "원본은 내가 보관할게. 방송용 원고랑 섞이면 안 되니까."
+    },
+    {
+      "index": 25,
+      "speaker": "unknown",
+      "text": "오늘 읽은 뒤에 반응도 적어야 해. 명섭 선생님한테 이번 주 계획 제출해야 하잖아."
+    },
+    {
+      "index": 26,
+      "speaker": "unknown",
+      "text": "사연 수 하나 늘었다고 끝난 거 아니야."
+    },
+    {
+      "index": 27,
+      "speaker": "seo-jina",
+      "text": "그 말 꼭 지금 해야 돼?"
+    },
+    {
+      "index": 28,
+      "speaker": "unknown",
+      "text": "지금 해야 네가 잊어버리지."
+    },
+    {
+      "index": 29,
+      "speaker": "unknown",
+      "text": "그리고 읽다가 누가 특정될 만한 말 더 나오면 바로 빼. 원고에 있어도."
+    },
+    {
+      "index": 30,
+      "speaker": "seo-jina",
+      "text": "알겠어."
+    },
+    {
+      "index": 31,
+      "speaker": "unknown",
+      "text": "방송 시작까지 삼 분 남았어."
+    },
+    {
+      "index": 32,
+      "speaker": "seo-jina",
+      "text": "안녕하세요. 점심시간 방송 ‘오후 다섯 시’입니다."
+    },
+    {
+      "index": 33,
+      "speaker": "seo-jina",
+      "text": "오늘은 사연함에 들어온 첫 번째 익명 사연을 읽겠습니다. 보내 준 사람의 이름이나 반은 밝히지 않겠습니다."
+    },
+    {
+      "index": 34,
+      "speaker": "seo-jina",
+      "text": "‘나는 요즘 수업이 끝나면 바로 일을 해야 해서, 대학 원서를 내는 게 나한테도 가능한 일인지 모르겠어. 계속 일하면 지금은 버틸 수 있는데, 원서를 쓰면 그 시간을 포기해야 할 수도 있잖아. 답을 정해 줄 사람은 없겠지만, 그래도 누군가한테 말하고 싶었어.’"
+    },
+    {
+      "index": 35,
+      "speaker": "unknown",
+      "text": "뭐야, 누구 얘기야?"
+    },
+    {
+      "index": 36,
+      "speaker": "unknown",
+      "text": "우리 반에도 알바하는 애 있잖아."
+    },
+    {
+      "index": 37,
+      "speaker": "seo-jina",
+      "text": "사연을 보낸 사람에게, 내가 대신 답을 정해 줄 수는 없을 것 같습니다. 일을 계속해야 하는 이유도, 원서를 쓰고 싶은 이유도 사연을 보낸 사람이 가장 잘 알고 있을 테니까요."
+    },
+    {
+      "index": 38,
+      "speaker": "seo-jina",
+      "text": "오늘 답을 정하지 못해도 괜찮습니다."
+    },
+    {
+      "index": 39,
+      "speaker": "seo-jina",
+      "text": "원서를 쓸지, 일을 더 할지, 둘 다 어떻게 해 볼지 바로 결정하지 못해도 괜찮습니다. 누군가에게 말한 것만으로 질문이 사라지지는 않겠지만, 적어도 혼자만 알고 있는 질문은 아니게 되니까요."
+    },
+    {
+      "index": 40,
+      "speaker": "seo-jina",
+      "text": "사연을 보내 준 사람에게, 오늘도 잘 버티라고 말하기보다 다음 질문을 해 보고 싶습니다. 원서를 포기하지 않으려면 무엇이 가장 먼저 필요할까요. 시간일 수도 있고, 돈일 수도 있고, 누군가의 도움이 필요할 수도 있습니다."
+    },
+    {
+      "index": 41,
+      "speaker": "seo-jina",
+      "text": "답이 생기면 다시 보내 주세요. 아직 답이 없어도 괜찮습니다. ‘오후 다섯 시’는 사연함을 열어 두겠습니다."
+    },
+    {
+      "index": 42,
+      "speaker": "seo-jina",
+      "text": "이상으로 오늘 점심방송을 마치겠습니다. 들어 줘서 고맙습니다."
+    },
+    {
+      "index": 43,
+      "speaker": "seo-jina",
+      "text": "원고에 없던 말 했지?"
+    },
+    {
+      "index": 44,
+      "speaker": "unknown",
+      "text": "다음부터는 표시라도 해. 나중에 방송 기록 정리할 때 헷갈려."
+    },
+    {
+      "index": 45,
+      "speaker": "seo-jina",
+      "text": "그 문장은 빼면 안 될 것 같았어."
+    },
+    {
+      "index": 46,
+      "speaker": "unknown",
+      "text": "알겠어. 그럼 방송 기록에는 넣자."
+    },
+    {
+      "index": 47,
+      "speaker": "unknown",
+      "text": "야, 도현아. 급식판 안 가져가?"
+    },
+    {
+      "index": 48,
+      "speaker": "lee-dohyun",
+      "text": "어. 지금 가."
+    }
+  ]
+}
