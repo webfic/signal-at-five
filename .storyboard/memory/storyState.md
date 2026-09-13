@@ -1,5 +1,37 @@
 # 이야기 상태
 <!-- through-scene: 32 -->
+<!-- scene-input: 1 sha256:922da0c9fcc8fc0049fc512128c997583ca95c89d138434f29452d7d259e8f79 -->
+<!-- scene-input: 2 sha256:2be128f8ab1e1c9f0d480b83f510f27e61c5095c3dbaacad9f93d2bc776809da -->
+<!-- scene-input: 3 sha256:05070110a3277425806b5bd1381b52ab7f864f7819a7086acb6fea661527907f -->
+<!-- scene-input: 4 sha256:fbb60af423057d6f600bd2e7e315520b02d436a3ef09387be02ec0ac5df93f3d -->
+<!-- scene-input: 5 sha256:29df1bde5c02d66ed946721225f1ffcf0d4baaa295a2e57d660efd6ac1e41757 -->
+<!-- scene-input: 6 sha256:772108b241cb4731753e9aedabe50c99dab197601433dabc15ee6c9a38d50a90 -->
+<!-- scene-input: 7 sha256:c801cd49b5b06677b109cb1fe7e20ea7b0e921c96db36483115c3cd3cf57137c -->
+<!-- scene-input: 8 sha256:f94d8838cd9e6b891582c837e3ffb612c4c6cc6c36c94fe4fce08f4f3ab89c55 -->
+<!-- scene-input: 9 sha256:b600723bd7d74dd0049cdb8a972cc8ae6ae929d984a1c3a09860a8c1376a1d0a -->
+<!-- scene-input: 10 sha256:eee8c3ab5572f93a858c858b752796c5f34d47ed4d583fafc1d3d41951974d49 -->
+<!-- scene-input: 11 sha256:ac50fb16f7ab560233fadeb819c12bd57af7259efa2f8dfb5a60ce77f868a373 -->
+<!-- scene-input: 12 sha256:94eb4fa2e653fa85139629487766cf1e08a54b4374cc9909a1bb1729ccd5674c -->
+<!-- scene-input: 13 sha256:0dad687cb62509097b31a64602a2d0ef29be3dc4ad355cc47d9074cbe8704432 -->
+<!-- scene-input: 14 sha256:c4ddcc530e5b117aeb81bf58708d602944c23f9cba1ee3c80703367b81ce57bf -->
+<!-- scene-input: 15 sha256:fd9c9150a1f75fcf1e10db747b5e42acc20a0c0b213e89dd441dbf65f2308b74 -->
+<!-- scene-input: 16 sha256:172543062310f88fd514588d1ab2d80ad15d4d794f5045ac88bc0fb08229b265 -->
+<!-- scene-input: 17 sha256:60d03a292e84246800ede6622be471b0ba62fb0946a39d61f99efce57876076f -->
+<!-- scene-input: 18 sha256:f2f73d0476a0c7c8959e1ae4d5833a5647747f6c29e5893b09dd2feffe896bcb -->
+<!-- scene-input: 19 sha256:3ae6814642f9eb0ab7c00f7f7776ae6c420006366143ed068835ac32469ad31f -->
+<!-- scene-input: 20 sha256:f403e4a3c9e2479cea133c8a9bf285e464cbe6dfd2809f4a1a0afd95969e407e -->
+<!-- scene-input: 21 sha256:7da56f45097bff87ccdc8e744292ac9c6dcf9088c3ee22e6e4d47e9600ef58a0 -->
+<!-- scene-input: 22 sha256:b54c9e6e88575eba96fad9ca9653de0cdb8ed1e551d7f767ef8b24ae18a32555 -->
+<!-- scene-input: 23 sha256:fbbf5869c0702d23628de39964a977f0519c3da0da7ab1667bffd6020ae5be74 -->
+<!-- scene-input: 24 sha256:ca66593351241a68896286f828d699006c34ab9b1b5b7ccfbeb6ab7b32dd0516 -->
+<!-- scene-input: 25 sha256:db0ed02fa47b03fda80475fab83616076b8d8ae9cdc1a1ca7e3c43bd822dbae7 -->
+<!-- scene-input: 26 sha256:a73484bffb462e5a8bf26f9ca31e0f81535c63595abbddaa9d9b0d1071aacdb4 -->
+<!-- scene-input: 27 sha256:3e1b0dbf541470211b528b1851b219889eca20d5aa13f3d32d7ffb8b32ed280d -->
+<!-- scene-input: 28 sha256:db6d9ad7c9602eacef788b068cfe35431b2279a6f920a978c22a5971413a3d2e -->
+<!-- scene-input: 29 sha256:9ef7f8387217e9166f014512c40af603b8801c1ab26880361f0ae13d3401ff2d -->
+<!-- scene-input: 30 sha256:3470dd430db7761bccf4e1dea740964f73abeaa0d738f5cd316baa5f8bd08d7b -->
+<!-- scene-input: 31 sha256:03395ff70fd13a778ff3530ef0c13c72be0d8412656ecc8c560cd229660b0058 -->
+<!-- scene-input: 32 sha256:13b95dd6d0c9fb79385c4a96dd853e81f38311e9f21e49e087fb8abaa6bf2c00 -->
 ## 확정 사실
 - [1] 진아는 익명 DJ ‘오후 다섯 시’로 점심방송 진행을 맡고 첫 방송을 마쳤다.
 - [1] 김명섭은 한 학기 안에 청취율이나 사연 수 등 방송 유지 근거가 되는 수치를 만들라는 조건으로 점심방송을 허용했다.
