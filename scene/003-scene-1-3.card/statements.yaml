@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 진아와 도현이 현실에서 처음 대화하지만 서로의 익명 정체를 알지 못하게 한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 떨어진 대본을 주워 준 도현에게 고맙다고 말하려다 어색해한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현이 진아의 방송 원고 속 문장을 보고도 사연 답장이라는 사실을 알아채지 못한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 도현이 떠난 뒤 손에 남은 종이의 온기를 의식한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 진아의 손글씨 원고
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현의 익명 사연 문체
+  source:
+    origin: author
+    command: migrate 0.15

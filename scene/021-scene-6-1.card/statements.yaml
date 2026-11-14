@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 사연 유출의 기술적 출발점과 접근 가능성을 제시한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 오래된 태블릿의 자동 백업을 모르고 있었고 유정은 정리 작업을 서두른다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현이 외부 저장장치 연결 기록을 발견한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 사연함 화면을 덮으며 불길한 감각을 느낀다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 자동 백업 폴더
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 외부 저장장치 기록
+  source:
+    origin: author
+    command: migrate 0.15

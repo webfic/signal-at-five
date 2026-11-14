@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 정체를 안 두 사람이 녹음 방송을 함께 편집하며 어색한 친밀감을 만든다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 사연자 도현에게 이전처럼 답할 수 없고 도현은 방송을 그만두라고 말하지 못한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 유정이 둘의 침묵을 보고 이미 무언가 달라졌음을 알아챈다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 도현의 이름을 부른 뒤 이어폰을 고쳐 쓴다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 유정의 관찰
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 정체를 아는 관계의 어색함
+  source:
+    origin: author
+    command: migrate 0.15

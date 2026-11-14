@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 도현이 방송에 답하는 두 번째 사연을 보내고 둘의 익명 대화를 시작한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 유정은 답장 형식의 방송이 청취자를 늘릴 수 있다며 진아를 설득한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현의 새 사연에는 진아가 방송에서 했던 말이 그대로 인용되어 있다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 누군가가 자기 목소리를 기다렸다는 사실에 조심스레 웃는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: DJ와 청취자의 연재 사연
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 사연 보관 파일
+  source:
+    origin: author
+    command: migrate 0.15

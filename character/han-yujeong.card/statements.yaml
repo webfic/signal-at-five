@@ -1,0 +1,61 @@
+- facet: description
+  value: 진아의 친구이자 방송부 PD. 두 사람을 가장 먼저 알아본다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 방송부를 살리기 위한 방안을 제안한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 진아의 익명성을 지키려 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: desire
+  value: 방송부를 살리려 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: f2fc220c-9eef-5ebe-bea7-ac12a2855b27
+  value: 방송부원
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: b2c401be-8885-5da8-89ca-971a0b34a0a0
+  value: 담당 교사
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: 90cfa0b3-e660-50d9-a1c9-c9cb0c596c1c
+  value: 방송부 업무를 함께하는 학생
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: arc
+  value: '유출 경위 (씬 27): 폐부 심사 자료를 만들기 위해 개인 계정으로 사연 파일을 백업했고, 공유 링크가 학생회 홍보 자료에 잘못 포함됐음을 밝힌다 / 존속 이후 (씬 31): 사연 관리 규칙을 맡는다'
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 소속
+  value: 방송부원
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 사연 관리
+  value: 방송부 존속 후 사연 관리 규칙을 맡는다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 태그
+  value: 방송부
+  source:
+    origin: author
+    command: migrate 0.15

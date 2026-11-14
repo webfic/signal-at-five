@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 진아가 우연히 도현의 아르바이트 현장을 보고 그의 현실을 처음 엿본다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 도현은 진아가 자신을 본 것을 불편해하며 대화를 피한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 진아가 산 따뜻한 캔커피를 도현은 받지 못하고 연우에게 넘긴다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 거절당한 손을 주머니에 넣고 도현의 피곤한 얼굴을 떠올린다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현의 야간 아르바이트
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 진학 상담 안내문
+  source:
+    origin: author
+    command: migrate 0.15

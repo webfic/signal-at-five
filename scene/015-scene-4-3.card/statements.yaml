@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 도현이 익명 사연에서 현실의 고민을 털어놓고 진아가 답을 준비한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 사연자가 진학을 포기하려는 이유를 묻고 싶지만 익명 규칙을 지켜야 한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 사연 끝에 도현이 우산 아래서 진아가 했던 말을 적는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 사연자와 도현을 같은 사람일지 모른다고 처음 의심한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 우산 아래의 대화
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 사연자의 정체 단서
+  source:
+    origin: author
+    command: migrate 0.15

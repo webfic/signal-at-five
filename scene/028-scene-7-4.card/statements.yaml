@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 진아와 도현이 신뢰 회복 방송을 준비하며 관계를 다시 선택한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 공개 사과가 피해자의 상처를 다시 꺼낼까 두렵고 도현은 침묵도 답이 아니라고 말한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현이 더 이상 익명 사연자가 아니라 진아의 이름을 부르며 원고를 함께 고친다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 도현에게 원고 한쪽을 건네고 같은 책상에 앉는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 피해자 동의 절차
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 마지막 방송의 실명 선언
+  source:
+    origin: author
+    command: migrate 0.15

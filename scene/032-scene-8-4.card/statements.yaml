@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 진아가 자신의 이름으로 도현에게 답하며 로맨스와 주제를 완결한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 익명 DJ를 끝내는 순간 방송이 달라질까 두렵고 도현은 마이크 밖에서 기다린다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 진아는 누구의 사연도 읽지 않고 자신의 이름으로 방송부의 새 약속과 도현에게 보내는 답을 말한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 방송을 끈 뒤 도현의 손등에 닿은 손을 피하지 않는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 다음 학기의 방송
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 불완전하지만 같은 방향의 첫사랑
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 봄 축제 전 청취율을 높이기 위한 신청곡 방송을 준비한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 수경은 학생회 예산을 받으려면 방송부가 축제 홍보를 맡아야 한다고 요구한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 신청곡 목록에 도현의 사연과 같은 제목의 곡이 들어온다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 업무처럼 시작한 방송 기획에 개인적인 기대를 섞는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 축제 홍보 협업
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 신청곡의 필체 단서
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,401 @@
+{
+  "sceneStem": "006-scene-2-2",
+  "bodyHash": "sha256:0cfcc127310fbad73f9be0c57321e8207335ea45bc856869a129a09322a6fc68",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "lee-dohyun",
+      "text": "봉투 필요하세요?"
+    },
+    {
+      "index": 2,
+      "speaker": "lee-dohyun",
+      "text": "카드 여기 대세요."
+    },
+    {
+      "index": 3,
+      "speaker": "unknown",
+      "text": "인쇄물 찾으러 왔는데요"
+    },
+    {
+      "index": 4,
+      "speaker": "lee-dohyun",
+      "text": "적립 있으세요?"
+    },
+    {
+      "index": 5,
+      "speaker": "lee-dohyun",
+      "text": "이제 소리 나"
+    },
+    {
+      "index": 6,
+      "speaker": "lee-dohyun",
+      "text": "이거 맞으세요?"
+    },
+    {
+      "index": 7,
+      "speaker": "lee-dohyun",
+      "text": "둘 다 따뜻한 거네."
+    },
+    {
+      "index": 8,
+      "speaker": "seo-jina",
+      "text": "얼마야?"
+    },
+    {
+      "index": 9,
+      "speaker": "lee-dohyun",
+      "text": "이천사백 원."
+    },
+    {
+      "index": 10,
+      "speaker": "lee-dohyun",
+      "text": "영수증 필요해?"
+    },
+    {
+      "index": 11,
+      "speaker": "seo-jina",
+      "text": "이건 네 거야."
+    },
+    {
+      "index": 12,
+      "speaker": "lee-dohyun",
+      "text": "근무 중엔 못 받아."
+    },
+    {
+      "index": 13,
+      "speaker": "seo-jina",
+      "text": "그냥 커피잖아."
+    },
+    {
+      "index": 14,
+      "speaker": "lee-dohyun",
+      "text": "안 돼."
+    },
+    {
+      "index": 15,
+      "speaker": "seo-jina",
+      "text": "끝나고 마시면 되잖아."
+    },
+    {
+      "index": 16,
+      "speaker": "lee-dohyun",
+      "text": "가져가."
+    },
+    {
+      "index": 17,
+      "speaker": "seo-jina",
+      "text": "지난번에 스피커 봐줬잖아. 고맙다고 주는 거야."
+    },
+    {
+      "index": 18,
+      "speaker": "lee-dohyun",
+      "text": "그건 그냥 본 거야."
+    },
+    {
+      "index": 19,
+      "speaker": "seo-jina",
+      "text": "그래도."
+    },
+    {
+      "index": 20,
+      "speaker": "lee-dohyun",
+      "text": "진아야."
+    },
+    {
+      "index": 21,
+      "speaker": "lee-dohyun",
+      "text": "나 일하는 중이야."
+    },
+    {
+      "index": 22,
+      "speaker": "park-yeonwoo",
+      "text": "안녕하세요."
+    },
+    {
+      "index": 23,
+      "speaker": "lee-dohyun",
+      "text": "뭐 필요해?"
+    },
+    {
+      "index": 24,
+      "speaker": "park-yeonwoo",
+      "text": "이거 안 마실 거면 내가 마신다."
+    },
+    {
+      "index": 25,
+      "speaker": "seo-jina",
+      "text": "연우야."
+    },
+    {
+      "index": 26,
+      "speaker": "park-yeonwoo",
+      "text": "왜. 계산은 끝났잖아."
+    },
+    {
+      "index": 27,
+      "speaker": "seo-jina",
+      "text": "그거 내 거였는데."
+    },
+    {
+      "index": 28,
+      "speaker": "park-yeonwoo",
+      "text": "네가 안 가져가잖아."
+    },
+    {
+      "index": 29,
+      "speaker": "seo-jina",
+      "text": "내가 안 가져간 게 아니라."
+    },
+    {
+      "index": 30,
+      "speaker": "park-yeonwoo",
+      "text": "알아. 다 봤어."
+    },
+    {
+      "index": 31,
+      "speaker": "lee-dohyun",
+      "text": "필요한 거 없으면 길 막지 마."
+    },
+    {
+      "index": 32,
+      "speaker": "park-yeonwoo",
+      "text": "나가자. 계속 서 있으면 손님 들어와."
+    },
+    {
+      "index": 33,
+      "speaker": "seo-jina",
+      "text": "인쇄물."
+    },
+    {
+      "index": 34,
+      "speaker": "seo-jina",
+      "text": "응. 그거."
+    },
+    {
+      "index": 35,
+      "speaker": "seo-jina",
+      "text": "고마워."
+    },
+    {
+      "index": 36,
+      "speaker": "park-yeonwoo",
+      "text": "진아야."
+    },
+    {
+      "index": 37,
+      "speaker": "seo-jina",
+      "text": "너 여기까지 왜 왔어?"
+    },
+    {
+      "index": 38,
+      "speaker": "park-yeonwoo",
+      "text": "학생회 서류를 두고 가서."
+    },
+    {
+      "index": 39,
+      "speaker": "seo-jina",
+      "text": "편의점에?"
+    },
+    {
+      "index": 40,
+      "speaker": "park-yeonwoo",
+      "text": "도현한테 맡겼어."
+    },
+    {
+      "index": 41,
+      "speaker": "park-yeonwoo",
+      "text": "너는 축제 홍보물 찾으러 온 거고."
+    },
+    {
+      "index": 42,
+      "speaker": "park-yeonwoo",
+      "text": "그래서 커피도 샀고."
+    },
+    {
+      "index": 43,
+      "speaker": "seo-jina",
+      "text": "그건 네가 마셨잖아."
+    },
+    {
+      "index": 44,
+      "speaker": "park-yeonwoo",
+      "text": "들고 집에 갈 거면 다시 사. 아직 따뜻하니까."
+    },
+    {
+      "index": 45,
+      "speaker": "park-yeonwoo",
+      "text": "도현, 열한 시까지 일해."
+    },
+    {
+      "index": 46,
+      "speaker": "seo-jina",
+      "text": "그걸 왜 말해?"
+    },
+    {
+      "index": 47,
+      "speaker": "seo-jina",
+      "text": "무심한 척하지 마."
+    },
+    {
+      "index": 48,
+      "speaker": "park-yeonwoo",
+      "text": "무심한 척한 적 없어."
+    },
+    {
+      "index": 49,
+      "speaker": "park-yeonwoo",
+      "text": "같은 반이니까 아는 거야. 근무 바뀌면 내가 가끔 대신 들어가기도 하고."
+    },
+    {
+      "index": 50,
+      "speaker": "seo-jina",
+      "text": "네가 대신 들어가?"
+    },
+    {
+      "index": 51,
+      "speaker": "park-yeonwoo",
+      "text": "학생회 일만 하는 건 아니거든."
+    },
+    {
+      "index": 52,
+      "speaker": "seo-jina",
+      "text": "저 안내문."
+    },
+    {
+      "index": 53,
+      "speaker": "seo-jina",
+      "text": "계산대 옆에 붙은 거."
+    },
+    {
+      "index": 54,
+      "speaker": "park-yeonwoo",
+      "text": "진학 상담?"
+    },
+    {
+      "index": 55,
+      "speaker": "seo-jina",
+      "text": "도현이 아까 그 앞에 서 있었어."
+    },
+    {
+      "index": 56,
+      "speaker": "park-yeonwoo",
+      "text": "계산대 안은 다 거기 앞이야."
+    },
+    {
+      "index": 57,
+      "speaker": "seo-jina",
+      "text": "아니, 그냥."
+    },
+    {
+      "index": 58,
+      "speaker": "park-yeonwoo",
+      "text": "도현 얘기 더 해 줄까 했는데."
+    },
+    {
+      "index": 59,
+      "speaker": "park-yeonwoo",
+      "text": "내가 대신 말하면 또 네가 원고에 적을 것 같아서."
+    },
+    {
+      "index": 60,
+      "speaker": "seo-jina",
+      "text": "내가 언제."
+    },
+    {
+      "index": 61,
+      "speaker": "park-yeonwoo",
+      "text": "방송에서 누가 말하지도 않은 답까지 해 줬잖아."
+    },
+    {
+      "index": 62,
+      "speaker": "park-yeonwoo",
+      "text": "학생회 홍보도 네 방송에 얹어야 하는 입장이라, 네가 사람 사정까지 방송 소재처럼 붙잡는 건 곤란해."
+    },
+    {
+      "index": 63,
+      "speaker": "seo-jina",
+      "text": "소재로 붙잡은 적 없어."
+    },
+    {
+      "index": 64,
+      "speaker": "park-yeonwoo",
+      "text": "그럼 더더욱 본인한테 들어."
+    },
+    {
+      "index": 65,
+      "speaker": "seo-jina",
+      "text": "도현이 말 안 하면?"
+    },
+    {
+      "index": 66,
+      "speaker": "park-yeonwoo",
+      "text": "그럼 그게 도현이 정한 선이겠지."
+    },
+    {
+      "index": 67,
+      "speaker": "seo-jina",
+      "text": "너는 사정 안다면서."
+    },
+    {
+      "index": 68,
+      "speaker": "park-yeonwoo",
+      "text": "알아도 내가 대신 결정할 일은 아니야."
+    },
+    {
+      "index": 69,
+      "speaker": "park-yeonwoo",
+      "text": "너도 방송할 때 이름 안 묻기로 했잖아. 그 약속은 지키면서, 왜 도현한테만 답을 받아 내려 해?"
+    },
+    {
+      "index": 70,
+      "speaker": "park-yeonwoo",
+      "text": "집 방향 저쪽이지?"
+    },
+    {
+      "index": 71,
+      "speaker": "park-yeonwoo",
+      "text": "가. 내일 홍보 문구 확인할 거니까 방송부실에 가져와."
+    },
+    {
+      "index": 72,
+      "speaker": "seo-jina",
+      "text": "알겠어."
+    },
+    {
+      "index": 73,
+      "speaker": "park-yeonwoo",
+      "text": "그리고 커피는 다시 사지 마. 도현 근무 끝날 때까지 편의점 앞에서 기다리는 것도 하지 말고."
+    },
+    {
+      "index": 74,
+      "speaker": "seo-jina",
+      "text": "내가 그럴 것 같아?"
+    },
+    {
+      "index": 75,
+      "speaker": "park-yeonwoo",
+      "text": "모르지. 네가 생각보다 오래 서 있더라."
+    },
+    {
+      "index": 76,
+      "speaker": "lee-dohyun",
+      "text": "근무 중엔 못 받아"
+    },
+    {
+      "index": 77,
+      "speaker": "seo-jina",
+      "text": "본인한테 들으라."
+    },
+    {
+      "index": 78,
+      "speaker": "unknown",
+      "text": "오늘은 답을 못 받아도 괜찮다."
+    },
+    {
+      "index": 79,
+      "speaker": "unknown",
+      "text": "오늘은 답을 못 받아도 괜찮다"
+    }
+  ]
+}

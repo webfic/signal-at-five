@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 진아와 도현이 공개 방송 준비를 함께 맡으며 관계를 진전시킨다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 수경은 방송부 지원 조건으로 진행자 신원 공개를 요구한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현이 진아 대신 익명 DJ 콘셉트가 프로젝트의 핵심이라고 주장한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 도현의 편을 든 말에 고개를 들지 못한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 정체 공개 요구
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 수경의 운영 권한
+  source:
+    origin: author
+    command: migrate 0.15

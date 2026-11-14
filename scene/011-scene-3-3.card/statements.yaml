@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 도현이 방송 장비 수리를 도우며 진아의 DJ 목소리에 가까워진다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 마이크 잡음을 고치려는 도현에게 자신의 방송 준비를 숨기려 한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현은 진아의 무심한 흥얼거림에서 익명 DJ와 비슷한 억양을 느낀다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 도현의 시선이 오래 머물자 목소리를 멈춘다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 마이크 수리 영수증
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현의 목소리 의심
+  source:
+    origin: author
+    command: migrate 0.15

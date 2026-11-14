@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 방송부 존속 가능성을 증명할 공개 방송을 성공시키고 정체 긴장을 높인다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 수경은 행사 시간이 줄었다며 DJ의 얼굴 공개를 다시 요구한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현이 객석 사연으로 진아에게만 알아들을 수 있는 고백 같은 문장을 보낸다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 원고를 쥔 손을 떨면서도 방송을 끝까지 이어 간다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현의 특정 표현
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 공개 방송 녹음본
+  source:
+    origin: author
+    command: migrate 0.15

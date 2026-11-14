@@ -1,0 +1,15 @@
+- facet: description
+  value: 진아가 도현의 아르바이트 현실을 처음 엿보는 장소
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 아르바이트
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 방과 후 저녁
+  source:
+    origin: author
+    command: migrate 0.15

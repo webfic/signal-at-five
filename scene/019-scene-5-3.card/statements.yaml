@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 정체 공개 후에도 익명 DJ 콘셉트를 유지할지 결정한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 명섭과 수경은 성과를 위해 DJ 정체 공개를 제안하고 진아는 방송의 약속을 지키고 싶다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현이 청취자 설문 결과를 가져와 익명성이 가장 큰 청취 이유임을 보여준다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 도현과 눈을 마주친 뒤 익명 DJ로 방송을 시작한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 청취자 설문 데이터
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 신원 공개 논쟁
+  source:
+    origin: author
+    command: migrate 0.15

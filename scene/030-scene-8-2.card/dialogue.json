@@ -1,0 +1,321 @@
+{
+  "sceneStem": "030-scene-8-2",
+  "bodyHash": "sha256:9dde1e25fff13d9138f97b581e827c3f940df56d0e752f2d518bc382b7fbd867",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "lee-dohyun",
+      "text": "오래 기다렸어?"
+    },
+    {
+      "index": 2,
+      "speaker": "seo-jina",
+      "text": "아니. 나도 방금 왔어."
+    },
+    {
+      "index": 3,
+      "speaker": "lee-dohyun",
+      "text": "지난주부터 야간 과정 좀 찾아봤어."
+    },
+    {
+      "index": 4,
+      "speaker": "lee-dohyun",
+      "text": "학교 끝나고 바로 갈 수 있는 데가 있더라. 수업도 저녁에 시작해서, 편의점 근무를 아예 빼진 않아도 돼."
+    },
+    {
+      "index": 5,
+      "speaker": "lee-dohyun",
+      "text": "주중 수업은 이틀이고, 나머지는 온라인이야. 출석은 빡빡한데 근무는 지금처럼 나눠서 할 수 있어."
+    },
+    {
+      "index": 6,
+      "speaker": "seo-jina",
+      "text": "편의점 근무는 그대로야?"
+    },
+    {
+      "index": 7,
+      "speaker": "lee-dohyun",
+      "text": "평일 마감은 계속 하고, 수업 있는 날만 교대 구하면 돼. 주말을 더 넣으면 맞출 수 있을 것 같고."
+    },
+    {
+      "index": 8,
+      "speaker": "lee-dohyun",
+      "text": "여긴 성적 기준 장학도 있어. 입학하고 첫 학기 성적 넘기면 다음 학기 등록금 일부 깎아 준대."
+    },
+    {
+      "index": 9,
+      "speaker": "seo-jina",
+      "text": "첫 학기 등록금은?"
+    },
+    {
+      "index": 10,
+      "speaker": "lee-dohyun",
+      "text": "그건 내가 내야지."
+    },
+    {
+      "index": 11,
+      "speaker": "lee-dohyun",
+      "text": "대신 입학 전에 낼 수 있는 장학이 하나 있대. 소득 증빙이랑 근무 확인서 내면 심사받는 거. 확정은 아니고."
+    },
+    {
+      "index": 12,
+      "speaker": "seo-jina",
+      "text": "그걸 다 언제 알아봤어?"
+    },
+    {
+      "index": 13,
+      "speaker": "lee-dohyun",
+      "text": "골목에서 네가 화냈던 날 밤부터."
+    },
+    {
+      "index": 14,
+      "speaker": "lee-dohyun",
+      "text": "그날 네가 준 자료도 그냥 넣어 둔 거 아니야. 야간 과정부터 찾아보고, 등록금이랑 근무 시간도 다시 계산했어."
+    },
+    {
+      "index": 15,
+      "speaker": "seo-jina",
+      "text": "도현아."
+    },
+    {
+      "index": 16,
+      "speaker": "lee-dohyun",
+      "text": "근데 네가 그래서 정한 건 아니야."
+    },
+    {
+      "index": 17,
+      "speaker": "lee-dohyun",
+      "text": "네가 화냈다고 원서 내는 것도 아니고, 네가 기다린다고 내는 것도 아니야. 계속 일만 할지, 공부까지 할지 생각하다가 알아본 거야."
+    },
+    {
+      "index": 18,
+      "speaker": "seo-jina",
+      "text": "내가 그렇게 들리게 했어. 네가 안 낸다고 하면 내가 실패한 것처럼 받아들였고, 네 사정도 내가 대신 설명하려 했어."
+    },
+    {
+      "index": 19,
+      "speaker": "lee-dohyun",
+      "text": "오늘도 그 얘기 하러 온 건 아니었어?"
+    },
+    {
+      "index": 20,
+      "speaker": "seo-jina",
+      "text": "이번엔 안 물으려고 왔어. 네가 말 안 하면, 그냥 같이 앉아 있으려고 했어."
+    },
+    {
+      "index": 21,
+      "speaker": "lee-dohyun",
+      "text": "그건 좀 낫네."
+    },
+    {
+      "index": 22,
+      "speaker": "park-yeonwoo",
+      "text": "둘 다 여기 있었네."
+    },
+    {
+      "index": 23,
+      "speaker": "seo-jina",
+      "text": "네가 그 서류를 왜 들고 있어?"
+    },
+    {
+      "index": 24,
+      "speaker": "park-yeonwoo",
+      "text": "도현이가 학교에 두고 갔어. 행정실에서 확인하고 가져왔지."
+    },
+    {
+      "index": 25,
+      "speaker": "park-yeonwoo",
+      "text": "접수 마감은 내일 오후 다섯 시야. 온라인으로 넣어도 증빙 서류는 내일까지 내야 하고."
+    },
+    {
+      "index": 26,
+      "speaker": "park-yeonwoo",
+      "text": "안다는 말 말고 확인해. 근무 확인서, 소득 증빙, 성적표, 장학 신청서. 하나라도 빠지면 장학 심사 못 들어가."
+    },
+    {
+      "index": 27,
+      "speaker": "park-yeonwoo",
+      "text": "야간 과정 원서는 접수비 결제까지 끝나야 완료야. 장학 서류엔 원서 번호도 적어야 하고. 원서부터 넣어."
+    },
+    {
+      "index": 28,
+      "speaker": "lee-dohyun",
+      "text": "근무 확인서는 오늘 받았어."
+    },
+    {
+      "index": 29,
+      "speaker": "park-yeonwoo",
+      "text": "성적표는 챙겼고?"
+    },
+    {
+      "index": 30,
+      "speaker": "park-yeonwoo",
+      "text": "소득 증빙은?"
+    },
+    {
+      "index": 31,
+      "speaker": "park-yeonwoo",
+      "text": "모서리 꺾였네. 다시 뽑을 시간 없을 수도 있으니까 조심해."
+    },
+    {
+      "index": 32,
+      "speaker": "seo-jina",
+      "text": "이제 괜찮아."
+    },
+    {
+      "index": 33,
+      "speaker": "park-yeonwoo",
+      "text": "오늘 안에 온라인 작성까지만 끝내. 결제는 내일 해도 되는데, 마감 직전까지 끌진 말고."
+    },
+    {
+      "index": 34,
+      "speaker": "lee-dohyun",
+      "text": "알겠어."
+    },
+    {
+      "index": 35,
+      "speaker": "park-yeonwoo",
+      "text": "진아도 옆에서 답 대신 고르진 마."
+    },
+    {
+      "index": 36,
+      "speaker": "seo-jina",
+      "text": "안 그래."
+    },
+    {
+      "index": 37,
+      "speaker": "park-yeonwoo",
+      "text": "이번에는?"
+    },
+    {
+      "index": 38,
+      "speaker": "seo-jina",
+      "text": "이번만이 아니라, 앞으로도 안 할 거야."
+    },
+    {
+      "index": 39,
+      "speaker": "lee-dohyun",
+      "text": "나 원서 낼 거야."
+    },
+    {
+      "index": 40,
+      "speaker": "seo-jina",
+      "text": "서류 안 빠지게 넣어."
+    },
+    {
+      "index": 41,
+      "speaker": "lee-dohyun",
+      "text": "그 말이야?"
+    },
+    {
+      "index": 42,
+      "speaker": "park-yeonwoo",
+      "text": "축하한다는 말보다 너희답네."
+    },
+    {
+      "index": 43,
+      "speaker": "seo-jina",
+      "text": "아직 다 끝난 건 아니잖아."
+    },
+    {
+      "index": 44,
+      "speaker": "lee-dohyun",
+      "text": "맞아. 내년에 어떻게 될진 몰라."
+    },
+    {
+      "index": 45,
+      "speaker": "lee-dohyun",
+      "text": "일 계속해야 할 수도 있고, 수업 따라가다 못 버틸 수도 있어. 장학도 떨어질 수 있고."
+    },
+    {
+      "index": 46,
+      "speaker": "seo-jina",
+      "text": "그래도 돼."
+    },
+    {
+      "index": 47,
+      "speaker": "seo-jina",
+      "text": "내년에 네가 어떻게 될지 지금 다 정할 필요 없어. 원서 내겠다고 네가 말한 거면 됐어."
+    },
+    {
+      "index": 48,
+      "speaker": "park-yeonwoo",
+      "text": "접수 끝나면 연락해. 서류 누락 있으면 내가 행정실에 다시 물어볼 테니까."
+    },
+    {
+      "index": 49,
+      "speaker": "lee-dohyun",
+      "text": "알겠어."
+    },
+    {
+      "index": 50,
+      "speaker": "park-yeonwoo",
+      "text": "진아도 옆에서 답 대신 고르진 마."
+    },
+    {
+      "index": 51,
+      "speaker": "seo-jina",
+      "text": "안 그래."
+    },
+    {
+      "index": 52,
+      "speaker": "park-yeonwoo",
+      "text": "이번에는?"
+    },
+    {
+      "index": 53,
+      "speaker": "seo-jina",
+      "text": "이번만이 아니라, 앞으로도 안 할 거야."
+    },
+    {
+      "index": 54,
+      "speaker": "lee-dohyun",
+      "text": "나 원서 낼 거야."
+    },
+    {
+      "index": 55,
+      "speaker": "seo-jina",
+      "text": "서류 안 빠지게 넣어."
+    },
+    {
+      "index": 56,
+      "speaker": "lee-dohyun",
+      "text": "그 말이야?"
+    },
+    {
+      "index": 57,
+      "speaker": "park-yeonwoo",
+      "text": "축하한다는 말보다 너희답네."
+    },
+    {
+      "index": 58,
+      "speaker": "seo-jina",
+      "text": "아직 다 끝난 건 아니잖아."
+    },
+    {
+      "index": 59,
+      "speaker": "lee-dohyun",
+      "text": "맞아. 내년에 어떻게 될진 몰라."
+    },
+    {
+      "index": 60,
+      "speaker": "lee-dohyun",
+      "text": "일 계속해야 할 수도 있고, 수업 따라가다 못 버틸 수도 있어. 장학도 떨어질 수 있고."
+    },
+    {
+      "index": 61,
+      "speaker": "seo-jina",
+      "text": "그래도 돼."
+    },
+    {
+      "index": 62,
+      "speaker": "seo-jina",
+      "text": "내년에 네가 어떻게 될지 지금 다 정할 필요 없어. 원서 내겠다고 네가 말한 거면 됐어."
+    },
+    {
+      "index": 63,
+      "speaker": "park-yeonwoo",
+      "text": "접수 끝나면 연락해. 서류 누락 있으면 내가 행정실에 다시 물어볼 테니까."
+    }
+  ]
+}

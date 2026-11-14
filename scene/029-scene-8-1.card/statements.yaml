@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 회복 방송 후 학생들의 반응으로 방송부 존속 가능성을 보여준다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 사연함을 다시 열어도 되는지 망설이고 명섭은 피해자 보호 기준을 확인한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 새 사연들은 개인 고백 대신 방송부를 지켜 달라는 목소리로 가득하다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 봉인해 둔 사연함 열쇠를 다시 돌린다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 방송부 존속 심사
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 새로운 사연 운영 규칙
+  source:
+    origin: author
+    command: migrate 0.15

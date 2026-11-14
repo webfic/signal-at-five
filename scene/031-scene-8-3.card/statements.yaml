@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 방송부 폐부 위기를 해결하고 조연들의 목적을 결산한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 심사위원은 유출 사고를 이유로 방송부 신뢰 회복이 충분한지 묻는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 수경이 학생회 공식 자료로 피해자 보호 규칙과 청취자 의견서를 제출하고, 명섭이 방송부 존속을 승인받는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 결과를 듣고도 바로 울지 못하다가 유정과 끌어안는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 방송부의 다음 학기
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 진아의 실명 방송
+  source:
+    origin: author
+    command: migrate 0.15

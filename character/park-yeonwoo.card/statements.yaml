@@ -1,0 +1,39 @@
+- facet: description
+  value: 학생회장. 진아의 공식적인 라이벌이자 삼각관계의 한 축.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 도현의 상황을 알고 있다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 도현을 대신해 결정하지 않으려 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: 90cfa0b3-e660-50d9-a1c9-c9cb0c596c1c
+  value: 친구
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: f2fc220c-9eef-5ebe-bea7-ac12a2855b27
+  value: 도현과 진아에게 우산을 건네고 먼저 떠난다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 도현과의 관계
+  value: 도현의 친구
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 도움
+  value: 도현의 편의점 근무를 대신 도와주기도 한다
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,331 @@
+{
+  "sceneStem": "008-scene-2-4",
+  "bodyHash": "sha256:3a7f096f129635a2fabc7305c15a0c624c60ce05d0cc1066b213becac9cac15c",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "seo-jina",
+      "text": "테스트, 하나 둘. 들리면 무대 쪽에서 손 들어 주세요."
+    },
+    {
+      "index": 2,
+      "speaker": "seo-jina",
+      "text": "유정아, 이거 소리가 이상해."
+    },
+    {
+      "index": 3,
+      "speaker": "han-yujeong",
+      "text": "마이크는 괜찮아. 선부터 바꿔 보자."
+    },
+    {
+      "index": 4,
+      "speaker": "seo-jina",
+      "text": "테스트, 하나 둘."
+    },
+    {
+      "index": 5,
+      "speaker": "lee-sugyeong",
+      "text": "방송부, 지금 들어갈 수 있나요?"
+    },
+    {
+      "index": 6,
+      "speaker": "han-yujeong",
+      "text": "선은 바꿨는데도 끊겨. 조금만 더 봐야 해."
+    },
+    {
+      "index": 7,
+      "speaker": "lee-sugyeong",
+      "text": "무대는 이미 시작했어요. 공연 사이 멘트부터 넣어야 해요. 빈 시간이 생기면 진행이 더 꼬여요."
+    },
+    {
+      "index": 8,
+      "speaker": "seo-jina",
+      "text": "잡음이 나도 시작하겠습니다."
+    },
+    {
+      "index": 9,
+      "speaker": "han-yujeong",
+      "text": "진아야, 목소리까지 끊기면 바로 손 들어. 내가 옆에서 볼게."
+    },
+    {
+      "index": 10,
+      "speaker": "seo-jina",
+      "text": "응. 읽을 수 있는 사연부터 넘겨 줘."
+    },
+    {
+      "index": 11,
+      "speaker": "lee-sugyeong",
+      "text": "첫 공연 끝나면 제가 신호할게요. 방송이 길어지면 다음 소개는 제가 줄이겠습니다."
+    },
+    {
+      "index": 12,
+      "speaker": "seo-jina",
+      "text": "안녕하세요. 봄 축제 생방송, ‘오후 다섯 시’입니다."
+    },
+    {
+      "index": 13,
+      "speaker": "seo-jina",
+      "text": "오늘은 무대 뒤 임시 부스에서 방송하고 있습니다. 장비 상태가 조금 좋지 않습니다."
+    },
+    {
+      "index": 14,
+      "speaker": "seo-jina",
+      "text": "잘 안 들리면 부스 가까이 와 주세요. 사연도 여기서 바로 받을게요."
+    },
+    {
+      "index": 15,
+      "speaker": "seo-jina",
+      "text": "오늘은 이름 없이도 됩니다. 읽히지 않아도 괜찮은 말이면, 접어서 넣어 주세요."
+    },
+    {
+      "index": 16,
+      "speaker": "lee-sugyeong",
+      "text": "다음 공연 소개는 짧게 할게요. 방송은 공연 끝날 때마다 사연 하나씩만 넣어 주세요."
+    },
+    {
+      "index": 17,
+      "speaker": "seo-jina",
+      "text": "알겠습니다."
+    },
+    {
+      "index": 18,
+      "speaker": "han-yujeong",
+      "text": "사연은 내가 먼저 보고 넘길게. 이름이나 반 적힌 건 표시해 둘 거고."
+    },
+    {
+      "index": 19,
+      "speaker": "seo-jina",
+      "text": "방송용 문안으로 바꿀 부분은 따로 빼 줘."
+    },
+    {
+      "index": 20,
+      "speaker": "han-yujeong",
+      "text": "알아. 네가 읽을 건 이쪽에 놓을게."
+    },
+    {
+      "index": 21,
+      "speaker": "lee-sugyeong",
+      "text": "학생회 안내도 한 번씩 넣어 주세요. 분실물 접수랑 체험 부스 마감 시간은 꼭요."
+    },
+    {
+      "index": 22,
+      "speaker": "seo-jina",
+      "text": "네. 사연 순서는 줄이지 않겠습니다."
+    },
+    {
+      "index": 23,
+      "speaker": "seo-jina",
+      "text": "다음 사연입니다. ‘축제라서 다들 같이 다니는데, 나는 같이 다닐 애가 없어서 운동장 가장자리만 돌고 있다. 지금이라도 누군가한테 먼저 말 걸어도 될까.’"
+    },
+    {
+      "index": 24,
+      "speaker": "seo-jina",
+      "text": "말을 걸어도 됩니다. 같은 곳을 맴돌고 있다면, 누군가도 먼저 말을 걸 기회를 기다리고 있을 수 있습니다."
+    },
+    {
+      "index": 25,
+      "speaker": "seo-jina",
+      "text": "다음 거 줘."
+    },
+    {
+      "index": 26,
+      "speaker": "han-yujeong",
+      "text": "이건 반이랑 이름이 있어서 못 읽어. 이건 문장만 남기면 돼."
+    },
+    {
+      "index": 27,
+      "speaker": "seo-jina",
+      "text": "분실물은 무대 오른쪽 학생회 부스에서 접수합니다. 체험 부스는 순서대로 마감되니, 신청한 학생은 안내를 확인해 주세요."
+    },
+    {
+      "index": 28,
+      "speaker": "han-yujeong",
+      "text": "진아야, 이거 넘친다."
+    },
+    {
+      "index": 29,
+      "speaker": "seo-jina",
+      "text": "옆에 쌓아 둬. 읽을 수 있는 것부터 골라."
+    },
+    {
+      "index": 30,
+      "speaker": "han-yujeong",
+      "text": "옆에 쌓아 두면 섞여. 상자 하나 가져올게."
+    },
+    {
+      "index": 31,
+      "speaker": "seo-jina",
+      "text": "다음 사연입니다. ‘오늘은 내가 누군지 말하지 않아도 되는 날 같아서 좋다. 그런데 누군가가 내 얘기를 들어 주면 좋겠다.’"
+    },
+    {
+      "index": 32,
+      "speaker": "seo-jina",
+      "text": "이름을 쓰지 않아도 괜찮습니다. 여기서는 말하고 싶은 만큼만 남겨도 됩니다."
+    },
+    {
+      "index": 33,
+      "speaker": "han-yujeong",
+      "text": "오늘 하루치가 지난 한 달보다 많아."
+    },
+    {
+      "index": 34,
+      "speaker": "han-yujeong",
+      "text": "관리표에 따로 적어야 해. 사연 수, 방송 수, 보류 수 전부."
+    },
+    {
+      "index": 35,
+      "speaker": "seo-jina",
+      "text": "보류는 이유도 적어 줘."
+    },
+    {
+      "index": 36,
+      "speaker": "han-yujeong",
+      "text": "당연하지. 오늘은 끝나고 같이 세자."
+    },
+    {
+      "index": 37,
+      "speaker": "lee-sugyeong",
+      "text": "다음은 마지막 무대예요. 방송부 마무리 들어갈 수 있나요?"
+    },
+    {
+      "index": 38,
+      "speaker": "han-yujeong",
+      "text": "이거, 마지막 곡으로 빼 둔 거."
+    },
+    {
+      "index": 39,
+      "speaker": "seo-jina",
+      "text": "응. 소개 없이 틀게."
+    },
+    {
+      "index": 40,
+      "speaker": "han-yujeong",
+      "text": "알겠어. 사연은 여기까지?"
+    },
+    {
+      "index": 41,
+      "speaker": "seo-jina",
+      "text": "마지막 곡 전에 하나만 더 읽을게."
+    },
+    {
+      "index": 42,
+      "speaker": "seo-jina",
+      "text": "마지막 사연입니다. ‘오늘 끝나고 나면 다시 말 못 할 것 같아서 쓴다. 네가 듣고 있었다면 됐어.’"
+    },
+    {
+      "index": 43,
+      "speaker": "seo-jina",
+      "text": "사연 고맙습니다. 이제 마지막 곡을 들려드리겠습니다."
+    },
+    {
+      "index": 44,
+      "speaker": "lee-sugyeong",
+      "text": "봄 축제 마지막 순서가 끝났습니다. 각 부스는 안내에 따라 정리해 주세요."
+    },
+    {
+      "index": 45,
+      "speaker": "han-yujeong",
+      "text": "이건 방송실 가서 열자. 여기서 더 받으면 안 돼."
+    },
+    {
+      "index": 46,
+      "speaker": "seo-jina",
+      "text": "응. 원본이랑 방송용 문안도 따로 넣어."
+    },
+    {
+      "index": 47,
+      "speaker": "lee-sugyeong",
+      "text": "방송 때문에 사람들 많이 모였어요. 무대 쪽도 덜 비었고요."
+    },
+    {
+      "index": 48,
+      "speaker": "han-yujeong",
+      "text": "장비만 멀쩡했으면 더 좋았겠지."
+    },
+    {
+      "index": 49,
+      "speaker": "lee-sugyeong",
+      "text": "그건 기록에 적어 둘게요. 오늘 진행 순서를 바꾼 것도요. 학생회 쪽 자료는 제가 정리하겠습니다."
+    },
+    {
+      "index": 50,
+      "speaker": "seo-jina",
+      "text": "감사합니다."
+    },
+    {
+      "index": 51,
+      "speaker": "kim-myeongseop",
+      "text": "수고했다. 소리가 좋지 않은데도 방송을 이어 갔구나."
+    },
+    {
+      "index": 52,
+      "speaker": "seo-jina",
+      "text": "케이블을 바꿨는데도 끊겼습니다. 가까이 와 달라고 안내했습니다."
+    },
+    {
+      "index": 53,
+      "speaker": "kim-myeongseop",
+      "text": "그 판단은 기록에 남겨라. 장비 문제와 대응, 사연 접수 수, 실제 방송 수를 구분해서."
+    },
+    {
+      "index": 54,
+      "speaker": "han-yujeong",
+      "text": "오늘 접수는 아직 세지 않았지만, 지난 한 달보다 많습니다."
+    },
+    {
+      "index": 55,
+      "speaker": "kim-myeongseop",
+      "text": "그 수치도 확인해서 적어."
+    },
+    {
+      "index": 56,
+      "speaker": "kim-myeongseop",
+      "text": "오늘 성과와는 별개로, 5월에 동아리 운영 심사가 잡혔다."
+    },
+    {
+      "index": 57,
+      "speaker": "han-yujeong",
+      "text": "심사요?"
+    },
+    {
+      "index": 58,
+      "speaker": "kim-myeongseop",
+      "text": "방송부 운영 기록, 예산 사용, 이용 실적을 제출해야 한다. 축제 하루가 잘됐다고 끝나는 일은 아니다."
+    },
+    {
+      "index": 59,
+      "speaker": "seo-jina",
+      "text": "날짜가 언제입니까?"
+    },
+    {
+      "index": 60,
+      "speaker": "kim-myeongseop",
+      "text": "5월 중순이다. 정확한 날짜는 공문이 오면 알려 주겠다."
+    },
+    {
+      "index": 61,
+      "speaker": "seo-jina",
+      "text": "준비하겠습니다."
+    },
+    {
+      "index": 62,
+      "speaker": "kim-myeongseop",
+      "text": "오늘 받은 사연도 기준대로 보관해라. 많이 들어왔다고 해서 전부 방송할 수는 없다."
+    },
+    {
+      "index": 63,
+      "speaker": "han-yujeong",
+      "text": "보류 사유까지 적겠습니다."
+    },
+    {
+      "index": 64,
+      "speaker": "kim-myeongseop",
+      "text": "그래. 심사에서는 그 기준도 본다."
+    },
+    {
+      "index": 65,
+      "speaker": "han-yujeong",
+      "text": "5월 중순이면, 오늘 자료부터 정리해야 해."
+    }
+  ]
+}

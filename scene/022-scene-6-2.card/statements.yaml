@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 유출된 사연이 학생들 사이에 퍼지고 진아의 방송이 직접 타격을 받는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 학생들이 타인의 사연 문장을 웃으며 읽는 모습을 막지 못한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 유출 캡처에는 도현의 사연으로만 알아볼 수 있는 문장이 포함되어 있다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 방송 시작 벨이 울려도 마이크 앞에 앉지 못한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현 사연의 식별 문장
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 유출 계정의 익명성
+  source:
+    origin: author
+    command: migrate 0.15

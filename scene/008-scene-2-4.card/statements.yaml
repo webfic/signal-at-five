@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 축제 방송을 통해 방송부의 가능성과 폐부 위기의 공식 신호를 함께 제시한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 장비 부족으로 생방송이 흔들리고 명섭은 다음 예산 심사를 경고한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 예상보다 많은 학생이 익명 DJ에게 사연을 보내며 방송이 축제 화제가 된다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 성공의 열기 속에서 곧 닥칠 심사를 의식한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 5월 동아리 운영 심사
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 폭증한 사연 데이터
+  source:
+    origin: author
+    command: migrate 0.15

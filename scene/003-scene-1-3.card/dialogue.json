@@ -1,0 +1,126 @@
+{
+  "sceneStem": "003-scene-1-3",
+  "bodyHash": "sha256:619e3a00f73ec2ba5458b644d6b5e2d5b542fea4908673b6bf178fd977f118e1",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "lee-dohyun",
+      "text": "이 문장, 본 적 있는 것 같은데."
+    },
+    {
+      "index": 2,
+      "speaker": "seo-jina",
+      "text": "아, 그건."
+    },
+    {
+      "index": 3,
+      "speaker": "seo-jina",
+      "text": "방송부 원고야."
+    },
+    {
+      "index": 4,
+      "speaker": "lee-dohyun",
+      "text": "순서 맞춰 놨어."
+    },
+    {
+      "index": 5,
+      "speaker": "seo-jina",
+      "text": "고마워."
+    },
+    {
+      "index": 6,
+      "speaker": "lee-dohyun",
+      "text": "이것도 있어."
+    },
+    {
+      "index": 7,
+      "speaker": "seo-jina",
+      "text": "응, 고마워."
+    },
+    {
+      "index": 8,
+      "speaker": "lee-dohyun",
+      "text": "점심 스피커."
+    },
+    {
+      "index": 9,
+      "speaker": "lee-dohyun",
+      "text": "3반은 잘 안 들려."
+    },
+    {
+      "index": 10,
+      "speaker": "lee-dohyun",
+      "text": "복도 쪽만 크고 교실 안은 끊겨. 오늘도 앞부분은 잘 안 들렸어."
+    },
+    {
+      "index": 11,
+      "speaker": "seo-jina",
+      "text": "3반이 잘 안 들렸어?"
+    },
+    {
+      "index": 12,
+      "speaker": "lee-dohyun",
+      "text": "응. 창가 쪽은 낫고, 뒤쪽은 거의 안 들려."
+    },
+    {
+      "index": 13,
+      "speaker": "seo-jina",
+      "text": "오늘 방송도 그랬어?"
+    },
+    {
+      "index": 14,
+      "speaker": "lee-dohyun",
+      "text": "처음엔 잘 안 들렸어. 중간부터는 좀 들렸고."
+    },
+    {
+      "index": 15,
+      "speaker": "seo-jina",
+      "text": "잠깐만."
+    },
+    {
+      "index": 16,
+      "speaker": "lee-dohyun",
+      "text": "펜 없어?"
+    },
+    {
+      "index": 17,
+      "speaker": "seo-jina",
+      "text": "응. 안에 두고 나온 것 같아."
+    },
+    {
+      "index": 18,
+      "speaker": "lee-dohyun",
+      "text": "나중에 적어도 돼."
+    },
+    {
+      "index": 19,
+      "speaker": "seo-jina",
+      "text": "그러면 잊을 것 같아."
+    },
+    {
+      "index": 20,
+      "speaker": "lee-sugyeong",
+      "text": "도현아!"
+    },
+    {
+      "index": 21,
+      "speaker": "lee-sugyeong",
+      "text": "빨리 와. 행정실 마감 전에 이거 내야 해."
+    },
+    {
+      "index": 22,
+      "speaker": "lee-sugyeong",
+      "text": "나 혼자 이거 들고 왔다 갔다 하게?"
+    },
+    {
+      "index": 23,
+      "speaker": "lee-sugyeong",
+      "text": "진짜 늦는다."
+    },
+    {
+      "index": 24,
+      "speaker": "lee-sugyeong",
+      "text": "도현아, 천천히 내려와."
+    }
+  ]
+}

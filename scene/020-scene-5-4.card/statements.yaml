@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 진아와 도현이 서로 좋아한다는 사실을 직접 말하지 못한 채 관계를 약속한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 도현이 미래 얘기를 피하는 것을 지적하고 도현은 답을 미룬다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현이 매일 사연을 보낸 이유가 진아의 답을 기다려서였다고 인정한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 도현의 소매를 잡았다가 종이비행기처럼 놓아준다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 미래를 말하지 못하는 도현
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 둘만 아는 정체 비밀
+  source:
+    origin: author
+    command: migrate 0.15

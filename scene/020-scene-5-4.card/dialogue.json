@@ -1,0 +1,411 @@
+{
+  "sceneStem": "020-scene-5-4",
+  "bodyHash": "sha256:ec3b7ae11c0c817d185434fd2f37a68ae28cc3b145fe0f0cdd489619ec287e76",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "lee-dohyun",
+      "text": "방송 끝났네."
+    },
+    {
+      "index": 2,
+      "speaker": "seo-jina",
+      "text": "응. 첫날이라 길게는 안 했어."
+    },
+    {
+      "index": 3,
+      "speaker": "lee-dohyun",
+      "text": "안 길게 한 것치고는, 할 말 다 했던데."
+    },
+    {
+      "index": 4,
+      "speaker": "seo-jina",
+      "text": "원고에 있던 말이야."
+    },
+    {
+      "index": 5,
+      "speaker": "seo-jina",
+      "text": "이거, 네 거야."
+    },
+    {
+      "index": 6,
+      "speaker": "seo-jina",
+      "text": "설명회 자료. 너 못 갔다고 했잖아."
+    },
+    {
+      "index": 7,
+      "speaker": "lee-dohyun",
+      "text": "그걸 네가 왜 챙겨."
+    },
+    {
+      "index": 8,
+      "speaker": "seo-jina",
+      "text": "내 것 챙기다가 같이 가져왔어."
+    },
+    {
+      "index": 9,
+      "speaker": "seo-jina",
+      "text": "야간 과정이랑 장학금 안내는 따로 넣어 뒀어. 전에 찾는다고 했던 거."
+    },
+    {
+      "index": 10,
+      "speaker": "lee-dohyun",
+      "text": "고맙다."
+    },
+    {
+      "index": 11,
+      "speaker": "seo-jina",
+      "text": "그냥 넣어 둔 거야. 꼭 원서 쓰라는 뜻은 아니고."
+    },
+    {
+      "index": 12,
+      "speaker": "seo-jina",
+      "text": "다음 설명회는 언제야?"
+    },
+    {
+      "index": 13,
+      "speaker": "lee-dohyun",
+      "text": "잘 모르겠는데."
+    },
+    {
+      "index": 14,
+      "speaker": "seo-jina",
+      "text": "학교에 또 올 수도 있잖아. 상담도 있고."
+    },
+    {
+      "index": 15,
+      "speaker": "lee-dohyun",
+      "text": "그건 나중에 보면 돼."
+    },
+    {
+      "index": 16,
+      "speaker": "seo-jina",
+      "text": "나중에가 언제인데."
+    },
+    {
+      "index": 17,
+      "speaker": "lee-dohyun",
+      "text": "스피커는 오늘 괜찮았어. 3반 쪽도 안 끊겼고."
+    },
+    {
+      "index": 18,
+      "speaker": "lee-dohyun",
+      "text": "근데 방송실 왼쪽 모니터는 케이블 다시 봐야 돼. 점심 끝나고 잡음 한 번 났어."
+    },
+    {
+      "index": 19,
+      "speaker": "seo-jina",
+      "text": "도현아."
+    },
+    {
+      "index": 20,
+      "speaker": "seo-jina",
+      "text": "왜 미래 얘기만 나오면 피해?"
+    },
+    {
+      "index": 21,
+      "speaker": "seo-jina",
+      "text": "방송 장비 얘기하지 마. 지금은 그 얘기 아니잖아."
+    },
+    {
+      "index": 22,
+      "speaker": "lee-dohyun",
+      "text": "피하는 거 아니야."
+    },
+    {
+      "index": 23,
+      "speaker": "seo-jina",
+      "text": "그럼 말해."
+    },
+    {
+      "index": 24,
+      "speaker": "seo-jina",
+      "text": "너 야간 과정도 찾아봤고, 장학금도 봤고, 상담도 생각한다고 했어. 근데 내가 물으면 맨날 나중에 보자고 하잖아."
+    },
+    {
+      "index": 25,
+      "speaker": "lee-dohyun",
+      "text": "생각 중이라고 했지."
+    },
+    {
+      "index": 26,
+      "speaker": "seo-jina",
+      "text": "계속 생각만 할 거야?"
+    },
+    {
+      "index": 27,
+      "speaker": "lee-dohyun",
+      "text": "지금 답해도 되는 건지 모르겠어서."
+    },
+    {
+      "index": 28,
+      "speaker": "seo-jina",
+      "text": "내년 얘기?"
+    },
+    {
+      "index": 29,
+      "speaker": "lee-dohyun",
+      "text": "그것도 그런데."
+    },
+    {
+      "index": 30,
+      "speaker": "seo-jina",
+      "text": "사연이 왜."
+    },
+    {
+      "index": 31,
+      "speaker": "lee-dohyun",
+      "text": "내가 매일 보낸 거."
+    },
+    {
+      "index": 32,
+      "speaker": "lee-dohyun",
+      "text": "처음엔 그냥 한 번 보내 본 거였어."
+    },
+    {
+      "index": 33,
+      "speaker": "seo-jina",
+      "text": "그 뒤에는?"
+    },
+    {
+      "index": 34,
+      "speaker": "lee-dohyun",
+      "text": "답 듣고 싶어서 보냈어."
+    },
+    {
+      "index": 35,
+      "speaker": "seo-jina",
+      "text": "무슨 답."
+    },
+    {
+      "index": 36,
+      "speaker": "lee-dohyun",
+      "text": "그건 이미 다 들었어."
+    },
+    {
+      "index": 37,
+      "speaker": "lee-dohyun",
+      "text": "방송에서."
+    },
+    {
+      "index": 38,
+      "speaker": "seo-jina",
+      "text": "내가 뭐라고 했는데."
+    },
+    {
+      "index": 39,
+      "speaker": "lee-dohyun",
+      "text": "이름 안 말해도 들을 수 있다고."
+    },
+    {
+      "index": 40,
+      "speaker": "lee-dohyun",
+      "text": "누군지 안 물어도 보낼 수 있다고 했잖아."
+    },
+    {
+      "index": 41,
+      "speaker": "seo-jina",
+      "text": "그건 방송부 기준 얘기였어."
+    },
+    {
+      "index": 42,
+      "speaker": "seo-jina",
+      "text": "그런 뜻으로 한 말은 아니었어."
+    },
+    {
+      "index": 43,
+      "speaker": "lee-dohyun",
+      "text": "그것도 알아."
+    },
+    {
+      "index": 44,
+      "speaker": "seo-jina",
+      "text": "그럼 왜 이미 들었다고 해."
+    },
+    {
+      "index": 45,
+      "speaker": "seo-jina",
+      "text": "나는 네가 사연 보낼 때."
+    },
+    {
+      "index": 46,
+      "speaker": "lee-dohyun",
+      "text": "진아야."
+    },
+    {
+      "index": 47,
+      "speaker": "lee-dohyun",
+      "text": "나 근무 시간이라."
+    },
+    {
+      "index": 48,
+      "speaker": "seo-jina",
+      "text": "지금 가야 돼?"
+    },
+    {
+      "index": 49,
+      "speaker": "seo-jina",
+      "text": "오늘도 늦게 끝나?"
+    },
+    {
+      "index": 50,
+      "speaker": "lee-dohyun",
+      "text": "열한 시."
+    },
+    {
+      "index": 51,
+      "speaker": "lee-dohyun",
+      "text": "장비 이상 나면 연락해."
+    },
+    {
+      "index": 52,
+      "speaker": "seo-jina",
+      "text": "그것만?"
+    },
+    {
+      "index": 53,
+      "speaker": "lee-dohyun",
+      "text": "그것부터."
+    },
+    {
+      "index": 54,
+      "speaker": "seo-jina",
+      "text": "내일도?"
+    },
+    {
+      "index": 55,
+      "speaker": "lee-dohyun",
+      "text": "내일도."
+    },
+    {
+      "index": 56,
+      "speaker": "seo-jina",
+      "text": "방송 끝나고도?"
+    },
+    {
+      "index": 57,
+      "speaker": "lee-dohyun",
+      "text": "네가 먼저 가 버리지 않으면."
+    },
+    {
+      "index": 58,
+      "speaker": "seo-jina",
+      "text": "알겠어."
+    },
+    {
+      "index": 59,
+      "speaker": "seo-jina",
+      "text": "자료 봐."
+    },
+    {
+      "index": 60,
+      "speaker": "seo-jina",
+      "text": "안 봐도 돼. 그냥 가지고만 있어도 돼."
+    },
+    {
+      "index": 61,
+      "speaker": "lee-dohyun",
+      "text": "그건 내가 정할게."
+    },
+    {
+      "index": 62,
+      "speaker": "seo-jina",
+      "text": "그런 뜻으로 한 말은 아니었어."
+    },
+    {
+      "index": 63,
+      "speaker": "lee-dohyun",
+      "text": "그것도 알아."
+    },
+    {
+      "index": 64,
+      "speaker": "seo-jina",
+      "text": "그럼 왜 이미 들었다고 해."
+    },
+    {
+      "index": 65,
+      "speaker": "seo-jina",
+      "text": "나는 네가 사연 보낼 때."
+    },
+    {
+      "index": 66,
+      "speaker": "lee-dohyun",
+      "text": "진아야."
+    },
+    {
+      "index": 67,
+      "speaker": "lee-dohyun",
+      "text": "나 근무 시간이라."
+    },
+    {
+      "index": 68,
+      "speaker": "seo-jina",
+      "text": "지금 가야 돼?"
+    },
+    {
+      "index": 69,
+      "speaker": "seo-jina",
+      "text": "오늘도 늦게 끝나?"
+    },
+    {
+      "index": 70,
+      "speaker": "lee-dohyun",
+      "text": "열한 시."
+    },
+    {
+      "index": 71,
+      "speaker": "lee-dohyun",
+      "text": "장비 이상 나면 연락해."
+    },
+    {
+      "index": 72,
+      "speaker": "seo-jina",
+      "text": "그것만?"
+    },
+    {
+      "index": 73,
+      "speaker": "lee-dohyun",
+      "text": "그것부터."
+    },
+    {
+      "index": 74,
+      "speaker": "seo-jina",
+      "text": "내일도?"
+    },
+    {
+      "index": 75,
+      "speaker": "lee-dohyun",
+      "text": "내일도."
+    },
+    {
+      "index": 76,
+      "speaker": "seo-jina",
+      "text": "방송 끝나고도?"
+    },
+    {
+      "index": 77,
+      "speaker": "lee-dohyun",
+      "text": "네가 먼저 가 버리지 않으면."
+    },
+    {
+      "index": 78,
+      "speaker": "seo-jina",
+      "text": "알겠어."
+    },
+    {
+      "index": 79,
+      "speaker": "seo-jina",
+      "text": "자료 봐."
+    },
+    {
+      "index": 80,
+      "speaker": "seo-jina",
+      "text": "안 봐도 돼. 그냥 가지고만 있어도 돼."
+    },
+    {
+      "index": 81,
+      "speaker": "lee-dohyun",
+      "text": "그건 내가 정할게."
+    }
+  ]
+}

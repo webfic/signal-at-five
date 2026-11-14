@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 도현의 진학 문제를 둘 사이의 직접 갈등으로 만든다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 도현이 설명회에 함께 가자고 한 약속을 취소하자 서운함을 숨긴다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현은 아르바이트 추가 근무를 택했다는 사실만 짧게 말한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 붙잡고 싶은 마음을 포스터 가장자리만 구기며 삼킨다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 추가 근무
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현의 약속 회피
+  source:
+    origin: author
+    command: migrate 0.15

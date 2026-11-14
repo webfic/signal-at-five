@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 학교가 방송부 중단과 사연함 폐쇄를 통보하며 위기를 최고조로 올린다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 명섭은 규정상 사연함을 닫아야 한다고 말하고 진아는 방송 자체가 사라질까 두려워한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 수경이 유출 피해 학생들의 익명 의견서를 모아 왔다며 진아에게 공동 대응을 제안한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 수경을 의심하던 마음을 거두지 못한 채 서류를 받는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 피해 학생 의견서
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 공동 대응 방송
+  source:
+    origin: author
+    command: migrate 0.15

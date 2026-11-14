@@ -1,0 +1,55 @@
+- facet: description
+  value: 국어교사이자 방송부 고문. 아이들을 지켜보는 유일한 어른.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 방송부 예산과 이용률을 검토한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 방송부를 보호하려 하지만 학교 규정을 따라야 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: desire
+  value: 학교 규정 안에서 방송부의 운영 가능성을 확인한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: f2fc220c-9eef-5ebe-bea7-ac12a2855b27
+  value: 방송부 담당 교사
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: b520e88b-de6e-5787-b825-a04ab97b7736
+  value: 방송부 담당 교사
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: 835232fd-08e8-5b4b-aba6-e28b6a08ef17
+  value: 학생회와 방송부 사안을 협의하는 교사
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: arc
+  value: '존속 판정 (씬 31): 수경이 제출한 자료와 함께 방송부 존속을 승인받는다'
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 직책
+  value: 방송부 담당 교사
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 태그
+  value: 교사, 방송부
+  source:
+    origin: author
+    command: migrate 0.15

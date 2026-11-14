@@ -1,0 +1,10 @@
+- facet: description
+  value: 진아와 도현이 미래에 관한 대화를 나누는 장소
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: time
+  value: 늦여름
+  source:
+    origin: author
+    command: migrate 0.15

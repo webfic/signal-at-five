@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 도현의 진학 포기 압박을 진아가 구체적으로 목격한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 진학 상담을 권하지만 도현은 성적표를 접어 가방에 넣는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현이 장학금 안내보다 야간 근무 교대표를 먼저 챙긴다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 도현에게 섣불리 괜찮다고 말하지 못하고 곁에 앉는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현의 진학 포기 압박
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 장학금 상담 기회
+  source:
+    origin: author
+    command: migrate 0.15

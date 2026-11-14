@@ -1,0 +1,35 @@
+- facet: purpose
+  value: 유출 범인을 단정하지 않고 조연들의 독립된 목적을 드러낸다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 수경은 방송 중단을 요구하고 유정은 학생회가 유출에 관여했을 수 있다고 의심한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 명섭은 학교 서버 관리자에게도 접근 기록이 남지 않았다고 밝힌다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 누구도 쉽게 믿을 수 없다는 감각에 목이 마른다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 접근 기록 공백
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 수경의 학생회 선거 목적
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 유정의 파일 정리
+  source:
+    origin: author
+    command: migrate 0.15

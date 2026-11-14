@@ -1,0 +1,15 @@
+- facet: description
+  value: 방송부가 방송과 사연 접수·보관 업무를 하는 장소
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 방송부
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: tags
+  value: 사연함
+  source:
+    origin: author
+    command: migrate 0.15

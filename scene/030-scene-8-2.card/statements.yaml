@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 도현이 자신의 진학과 생계에 관한 결정을 주체적으로 말한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 도현의 선택이 자신 때문이 되지 않기를 바라며 답을 재촉하지 않는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현은 야간 과정과 장학 제도를 알아봤고 원서를 내겠다고 말한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 축하 대신 도현의 서류 모서리를 펴 주며 웃는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현의 진학 선택
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 서로에게 약속하지 않는 미래
+  source:
+    origin: author
+    command: migrate 0.15

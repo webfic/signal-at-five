@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 진아와 도현이 유출의 상처 앞에서 처음 크게 충돌한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 도현에게 미안하다고 하지만 도현은 사연을 왜 보관했냐고 묻는다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현은 자신의 사연이 들킨 것보다 진아가 혼자 책임지려는 태도에 더 화난 듯 보인다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 사과를 끝내지 못하고 방송실 문을 잠근다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 진아의 책임감
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현의 상처가 된 사연
+  source:
+    origin: author
+    command: migrate 0.15

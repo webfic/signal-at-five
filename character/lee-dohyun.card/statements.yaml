@@ -1,0 +1,61 @@
+- facet: description
+  value: 2학년. 말수 적은 낙제생. 오토바이 정비에 재능이 있고 자퇴를 생각한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 시간을 돈처럼 아껴 쓴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 진학과 생계 사이에서 갈등한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: desire
+  value: 생계를 계속 병행하면서 대학 진학을 시작할 선택을 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: 5db45335-d3b0-54de-a11d-f0e49542c618
+  value: 친구
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: f2fc220c-9eef-5ebe-bea7-ac12a2855b27
+  value: 익명 사연자와 익명 DJ로 관계를 맺다가 서로의 정체를 안다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: arc
+  value: '익명 사연 (씬 20): 진아의 답을 기다려 매일 사연을 보냈다고 인정한다 / 정체 공개 (씬 16): 진아가 익명 DJ임을 안다 / 진학 선택 (씬 30): 야간 과정과 장학 제도를 알아보고 원서를 내겠다고 말한다'
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 아르바이트
+  value: 방과 후 편의점에서 일하며 야간 근무도 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 기술
+  value: 전자기기 수리에 익숙하다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 진학
+  value: 가정 형편 때문에 대학 진학을 망설이며, 야간 과정과 장학 제도를 알아보고 원서를 내기로 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 태그
+  value: 방송부 기술 지원, 편의점 아르바이트
+  source:
+    origin: author
+    command: migrate 0.15

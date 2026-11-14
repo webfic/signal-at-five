@@ -1,0 +1,351 @@
+{
+  "sceneStem": "007-scene-2-3",
+  "bodyHash": "sha256:5afa6433f18faf2ac52b79fe6e543b6fd19735e3bb6a7fe683dbbfdb4790aee4",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "unknown",
+      "text": "오늘은 답을 못 받아도 괜찮다."
+    },
+    {
+      "index": 2,
+      "speaker": "seo-jina",
+      "text": "괜찮다고 말해 줘서 고마워요. 그래도 누군가에게 남기고 싶었던 말이라면, 오늘은 여기까지 와도 됩니다."
+    },
+    {
+      "index": 3,
+      "speaker": "seo-jina",
+      "text": "말을 끝까지 적지 못한 날도 있겠죠. 오늘은 답을 못 받아도 괜찮다고 적은 마음은, 이 방송에서 잊지 않겠습니다."
+    },
+    {
+      "index": 4,
+      "speaker": "han-yujeong",
+      "text": "아직도 원고 고쳐?"
+    },
+    {
+      "index": 5,
+      "speaker": "seo-jina",
+      "text": "응. 사연이 너무 짧아."
+    },
+    {
+      "index": 6,
+      "speaker": "han-yujeong",
+      "text": "짧다고 막 늘리면 안 되지. 네가 답을 대신 만들어 주는 것도 아니고."
+    },
+    {
+      "index": 7,
+      "speaker": "seo-jina",
+      "text": "그건 아닌데. 한 줄만 읽고 끝내면, 너무 쉽게 넘기는 것 같아서."
+    },
+    {
+      "index": 8,
+      "speaker": "han-yujeong",
+      "text": "이번 방송부터 이거 쓸 거야. 교실별로 누가 듣는지까지는 못 봐도, 스피커 켠 반이 몇 개인지는 확인할 수 있잖아."
+    },
+    {
+      "index": 9,
+      "speaker": "seo-jina",
+      "text": "네가 다 확인해?"
+    },
+    {
+      "index": 10,
+      "speaker": "han-yujeong",
+      "text": "내가 조정실에 있을 거고, 쉬는 시간에 몇 반만 돌면 돼. 복도 반응도 적어 둘 거야."
+    },
+    {
+      "index": 11,
+      "speaker": "seo-jina",
+      "text": "청취율표까지 만들어?"
+    },
+    {
+      "index": 12,
+      "speaker": "han-yujeong",
+      "text": "명섭 선생님이 수치 가져오라고 했잖아. 사연 수만으로는 부족할 수도 있어."
+    },
+    {
+      "index": 13,
+      "speaker": "han-yujeong",
+      "text": "그리고 오늘 네가 질문 던지면, 이건 확실히 늘어날 것 같아."
+    },
+    {
+      "index": 14,
+      "speaker": "han-yujeong",
+      "text": "사연 읽는 대신 말이야. 답을 못 받아도 괜찮다는 사람한테 굳이 답을 붙이지 말고, 다른 애들한테도 오늘 못 한 말 하나 보내 보라고 하면 되잖아."
+    },
+    {
+      "index": 15,
+      "speaker": "seo-jina",
+      "text": "그걸 방송에서 바로 해도 될까?"
+    },
+    {
+      "index": 16,
+      "speaker": "han-yujeong",
+      "text": "접수함은 열어 둘 거고, 이름은 안 받으면 돼. 사연 관리 기준도 안 깨져."
+    },
+    {
+      "index": 17,
+      "speaker": "seo-jina",
+      "text": "오늘은 사연 한 장 대신, 듣고 있는 여러분께 먼저 질문을 남기겠습니다."
+    },
+    {
+      "index": 18,
+      "speaker": "seo-jina",
+      "text": "오늘 하루, 끝까지 하지 못한 말이 있다면 방송부 접수함에 보내 주세요. 받는 사람의 이름도, 보내는 사람의 이름도 적지 않아도 됩니다. 다만 그 말이 오늘 여기까지 왔다는 건, 제가 기억하겠습니다."
+    },
+    {
+      "index": 19,
+      "speaker": "han-yujeong",
+      "text": "이 정도면 돼. 사연자한테만 말 거는 것처럼 안 들리고."
+    },
+    {
+      "index": 20,
+      "speaker": "seo-jina",
+      "text": "‘기억하겠습니다’는 괜찮아?"
+    },
+    {
+      "index": 21,
+      "speaker": "han-yujeong",
+      "text": "네가 방송 기록 남기는 사람이잖아. 그 말은 네가 해도 돼."
+    },
+    {
+      "index": 22,
+      "speaker": "han-yujeong",
+      "text": "접수함은 복도 쪽에 둘게. 방송 시작 전에 테이프 끝도 다시 붙이고."
+    },
+    {
+      "index": 23,
+      "speaker": "seo-jina",
+      "text": "유정아."
+    },
+    {
+      "index": 24,
+      "speaker": "seo-jina",
+      "text": "오늘도 내 목소리만 나가게 해."
+    },
+    {
+      "index": 25,
+      "speaker": "han-yujeong",
+      "text": "알아. 네 이름은 네가 말할 때까지 안 나가."
+    },
+    {
+      "index": 26,
+      "speaker": "han-yujeong",
+      "text": "마이크 테스트."
+    },
+    {
+      "index": 27,
+      "speaker": "seo-jina",
+      "text": "하나, 둘. 오후 다섯 시입니다."
+    },
+    {
+      "index": 28,
+      "speaker": "han-yujeong",
+      "text": "3반도 들어와. 아까 확인했어."
+    },
+    {
+      "index": 29,
+      "speaker": "seo-jina",
+      "text": "잡음은?"
+    },
+    {
+      "index": 30,
+      "speaker": "han-yujeong",
+      "text": "없어. 시작해."
+    },
+    {
+      "index": 31,
+      "speaker": "seo-jina",
+      "text": "점심시간 방송을 시작하겠습니다. 안녕하세요. 오후 다섯 시입니다."
+    },
+    {
+      "index": 32,
+      "speaker": "unknown",
+      "text": "이거 그 익명 방송 맞지?"
+    },
+    {
+      "index": 33,
+      "speaker": "unknown",
+      "text": "응. 오늘은 신청곡 아니래."
+    },
+    {
+      "index": 34,
+      "speaker": "unknown",
+      "text": "조용히 좀 해 봐. 시작했잖아."
+    },
+    {
+      "index": 35,
+      "speaker": "seo-jina",
+      "text": "오늘은 사연을 읽기 전에, 듣고 있는 여러분께 질문 하나를 남기겠습니다."
+    },
+    {
+      "index": 36,
+      "speaker": "seo-jina",
+      "text": "오늘 하루, 끝까지 하지 못한 말이 있다면 방송부 접수함에 보내 주세요."
+    },
+    {
+      "index": 37,
+      "speaker": "seo-jina",
+      "text": "받는 사람의 이름도, 보내는 사람의 이름도 적지 않아도 됩니다."
+    },
+    {
+      "index": 38,
+      "speaker": "unknown",
+      "text": "왜 멈췄지?"
+    },
+    {
+      "index": 39,
+      "speaker": "seo-jina",
+      "text": "오늘 말하지 못한 걸, 꼭 오늘 안에 말해야 하는 건 아니라고 생각합니다."
+    },
+    {
+      "index": 40,
+      "speaker": "seo-jina",
+      "text": "그래도 혼자만 알고 있던 문장이 있다면, 여기에는 두고 가도 됩니다. 방송이 끝난 뒤에도 접수함은 열어 두겠습니다."
+    },
+    {
+      "index": 41,
+      "speaker": "seo-jina",
+      "text": "보내 주신 쪽지는 다음 방송에서 익명 기준을 지켜 소개하겠습니다. 오늘 방송은 여기까지입니다. 오후 다섯 시이었습니다."
+    },
+    {
+      "index": 42,
+      "speaker": "han-yujeong",
+      "text": "이거 한 번 비웠는데, 다시 찼어."
+    },
+    {
+      "index": 43,
+      "speaker": "han-yujeong",
+      "text": "그래서 두 번 비웠어. 복도 애들이 넣고, 교실 애들이 또 가져왔어."
+    },
+    {
+      "index": 44,
+      "speaker": "seo-jina",
+      "text": "이거 다 오늘 온 거야?"
+    },
+    {
+      "index": 45,
+      "speaker": "han-yujeong",
+      "text": "응. 이름 적힌 건 아직 안 봤어. 방송용으로 걸러야지."
+    },
+    {
+      "index": 46,
+      "speaker": "han-yujeong",
+      "text": "그리고 이거 봐."
+    },
+    {
+      "index": 47,
+      "speaker": "han-yujeong",
+      "text": "처음으로 절반 넘는 교실이 들었어. 복도에 멈춘 애들도 있었고."
+    },
+    {
+      "index": 48,
+      "speaker": "seo-jina",
+      "text": "정확해?"
+    },
+    {
+      "index": 49,
+      "speaker": "han-yujeong",
+      "text": "내가 대충 적은 거 아니야. 반마다 확인했어."
+    },
+    {
+      "index": 50,
+      "speaker": "han-yujeong",
+      "text": "다음 방송 전에 이 수치 정리해서 계획서에 넣자. 명섭 선생님한테도 보여 줄 수 있어."
+    },
+    {
+      "index": 51,
+      "speaker": "han-yujeong",
+      "text": "진아야, 너 아까 원고에 없던 말 했지."
+    },
+    {
+      "index": 52,
+      "speaker": "han-yujeong",
+      "text": "다음에는 미리 적어 둬. 오늘은 괜찮았는데, 네가 멈춘 시간까지 그대로 나갔어."
+    },
+    {
+      "index": 53,
+      "speaker": "han-yujeong",
+      "text": "그래도 애들은 듣더라."
+    },
+    {
+      "index": 54,
+      "speaker": "seo-jina",
+      "text": "쪽지부터 분류하자."
+    },
+    {
+      "index": 55,
+      "speaker": "seo-jina",
+      "text": "그래도 혼자만 알고 있던 문장이 있다면, 여기에는 두고 가도 됩니다. 방송이 끝난 뒤에도 접수함은 열어 두겠습니다."
+    },
+    {
+      "index": 56,
+      "speaker": "seo-jina",
+      "text": "보내 주신 쪽지는 다음 방송에서 익명 기준을 지켜 소개하겠습니다. 오늘 방송은 여기까지입니다. 오후 다섯 시이었습니다."
+    },
+    {
+      "index": 57,
+      "speaker": "han-yujeong",
+      "text": "이거 한 번 비웠는데, 다시 찼어."
+    },
+    {
+      "index": 58,
+      "speaker": "han-yujeong",
+      "text": "그래서 두 번 비웠어. 복도 애들이 넣고, 교실 애들이 또 가져왔어."
+    },
+    {
+      "index": 59,
+      "speaker": "seo-jina",
+      "text": "이거 다 오늘 온 거야?"
+    },
+    {
+      "index": 60,
+      "speaker": "han-yujeong",
+      "text": "응. 이름 적힌 건 아직 안 봤어. 방송용으로 걸러야지."
+    },
+    {
+      "index": 61,
+      "speaker": "han-yujeong",
+      "text": "그리고 이거 봐."
+    },
+    {
+      "index": 62,
+      "speaker": "han-yujeong",
+      "text": "처음으로 절반 넘는 교실이 들었어. 복도에 멈춘 애들도 있었고."
+    },
+    {
+      "index": 63,
+      "speaker": "seo-jina",
+      "text": "정확해?"
+    },
+    {
+      "index": 64,
+      "speaker": "han-yujeong",
+      "text": "내가 대충 적은 거 아니야. 반마다 확인했어."
+    },
+    {
+      "index": 65,
+      "speaker": "han-yujeong",
+      "text": "다음 방송 전에 이 수치 정리해서 계획서에 넣자. 명섭 선생님한테도 보여 줄 수 있어."
+    },
+    {
+      "index": 66,
+      "speaker": "han-yujeong",
+      "text": "진아야, 너 아까 원고에 없던 말 했지."
+    },
+    {
+      "index": 67,
+      "speaker": "han-yujeong",
+      "text": "다음에는 미리 적어 둬. 오늘은 괜찮았는데, 네가 멈춘 시간까지 그대로 나갔어."
+    },
+    {
+      "index": 68,
+      "speaker": "han-yujeong",
+      "text": "그래도 애들은 듣더라."
+    },
+    {
+      "index": 69,
+      "speaker": "seo-jina",
+      "text": "쪽지부터 분류하자."
+    }
+  ]
+}

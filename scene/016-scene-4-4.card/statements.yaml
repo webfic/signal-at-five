@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 정체 공개를 통해 전반부를 끝내고 관계의 조건을 완전히 바꾼다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 도현의 사연 답장을 읽으려 하고 도현은 진아가 DJ인지 확인하려 한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 정전된 방송실에서 진아가 어둠 속 마이크로 사연의 마지막 답을 말하고, 도현이 자신의 이름을 밝힌다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 놀라 물러났다가 도현의 목소리를 듣고 멈춘다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 정전된 방송실
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 정체를 안 뒤의 익명 규칙 붕괴
+  source:
+    origin: author
+    command: migrate 0.15

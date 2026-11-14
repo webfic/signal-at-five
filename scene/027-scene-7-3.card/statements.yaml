@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 유출 경로를 밝혀 책임과 회복의 방향을 만든다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 유정의 정리 작업에서 빠진 백업 파일을 발견하고 유정을 의심한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 유정은 폐부 심사 자료를 만들려다 개인 계정으로 백업했고, 그 계정의 공유 링크가 학생회 홍보 자료에 잘못 포함됐음을 밝힌다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 화를 내기보다 유정이 떨리는 손으로 삭제 기록을 찾는 모습을 본다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 공유 링크 실수
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 유정의 사과와 책임
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,30 @@
+- facet: purpose
+  value: 진아가 도현의 사연을 읽고 익명 청취자에게 처음 답한다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: conflict
+  value: 진아는 너무 개인적인 사연을 방송해도 될지 망설인다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: twist
+  value: 도현은 자신의 사연이 읽힌 직후 방송실 방향을 바라본다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: emotionalShift
+  value: 진아는 보이지 않는 청취자의 반응을 상상하며 목소리를 낮춘다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 도현의 매일 사연
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: foreshadowing
+  value: 연우가 도현의 사정을 눈치챈다.
+  source:
+    origin: author
+    command: migrate 0.15

@@ -1,0 +1,656 @@
+{
+  "sceneStem": "005-scene-2-1",
+  "bodyHash": "sha256:239f82c59d00be2d5f888b21188643306dcb822a26ee3e75ee18a1d863fbc632",
+  "turns": [
+    {
+      "index": 1,
+      "speaker": "han-yujeong",
+      "text": "김명섭 선생님이 다음 제출할 때는 숫자도 같이 보겠다고 했잖아."
+    },
+    {
+      "index": 2,
+      "speaker": "seo-jina",
+      "text": "사연 수랑 들었다는 반응도 적으면 돼."
+    },
+    {
+      "index": 3,
+      "speaker": "han-yujeong",
+      "text": "그걸 뭘로 적을 건데. ‘애들이 좀 들은 것 같음’이라고 쓸 거야?"
+    },
+    {
+      "index": 4,
+      "speaker": "seo-jina",
+      "text": "그렇게는 안 써."
+    },
+    {
+      "index": 5,
+      "speaker": "seo-jina",
+      "text": "신청곡 받을래."
+    },
+    {
+      "index": 6,
+      "speaker": "han-yujeong",
+      "text": "신청곡을?"
+    },
+    {
+      "index": 7,
+      "speaker": "seo-jina",
+      "text": "점심방송 전에 받으면 종이 수를 셀 수 있어. 방송에서 몇 곡 나갔는지도 남기고."
+    },
+    {
+      "index": 8,
+      "speaker": "han-yujeong",
+      "text": "좋은데, 사연이랑 같이 하면 너무 길지 않아?"
+    },
+    {
+      "index": 9,
+      "speaker": "seo-jina",
+      "text": "같은 날에 다 하지 말자."
+    },
+    {
+      "index": 10,
+      "speaker": "han-yujeong",
+      "text": "요일 나눠서?"
+    },
+    {
+      "index": 11,
+      "speaker": "seo-jina",
+      "text": "사연 읽고 답하는 날이랑 신청곡 받는 날을 나눠. 사연은 지금 순서대로 하고, 신청곡은 다른 날에 짧게."
+    },
+    {
+      "index": 12,
+      "speaker": "han-yujeong",
+      "text": "월요일이랑 목요일은 사연. 화요일이랑 금요일은 신청곡. 수요일은 스피커 점검 결과 보고 정리?"
+    },
+    {
+      "index": 13,
+      "speaker": "seo-jina",
+      "text": "신청곡은 제목이랑 신청한 이유만. 이름은 안 받아도 돼."
+    },
+    {
+      "index": 14,
+      "speaker": "han-yujeong",
+      "text": "이유도 익명으로?"
+    },
+    {
+      "index": 15,
+      "speaker": "seo-jina",
+      "text": "응. 이름 적고 싶은 사람만 적게."
+    },
+    {
+      "index": 16,
+      "speaker": "han-yujeong",
+      "text": "사연함이랑 신청곡 접수함을 같이 쓰면 헷갈릴 수도 있겠다."
+    },
+    {
+      "index": 17,
+      "speaker": "seo-jina",
+      "text": "종이 양식을 따로 만들자. 사연은 접어서 넣고, 신청곡은 제목 쓰는 칸을 크게."
+    },
+    {
+      "index": 18,
+      "speaker": "han-yujeong",
+      "text": "그럼 사연함 열쇠는 내가 관리하고, 신청곡 접수함은 방송 시작 전에 같이 열어."
+    },
+    {
+      "index": 19,
+      "speaker": "seo-jina",
+      "text": "관리표에도 따로 적자. 들어온 수, 방송한 수, 보류한 수."
+    },
+    {
+      "index": 20,
+      "speaker": "han-yujeong",
+      "text": "보류한 수까지 적어?"
+    },
+    {
+      "index": 21,
+      "speaker": "seo-jina",
+      "text": "왜 안 내보냈는지도 남겨야 해."
+    },
+    {
+      "index": 22,
+      "speaker": "han-yujeong",
+      "text": "너 진짜 방송부 살리려고 하는구나."
+    },
+    {
+      "index": 23,
+      "speaker": "han-yujeong",
+      "text": "이걸 신청곡 접수함으로 쓰면 되겠다."
+    },
+    {
+      "index": 24,
+      "speaker": "seo-jina",
+      "text": "겉에 표시 붙여야 해."
+    },
+    {
+      "index": 25,
+      "speaker": "han-yujeong",
+      "text": "내가 쓸게. ‘봄 축제 전 신청곡’은 어때?"
+    },
+    {
+      "index": 26,
+      "speaker": "seo-jina",
+      "text": "축제 전이라고만 쓰면 홍보 같아 보여."
+    },
+    {
+      "index": 27,
+      "speaker": "han-yujeong",
+      "text": "신청곡 받는 건데?"
+    },
+    {
+      "index": 28,
+      "speaker": "seo-jina",
+      "text": "그래도 그냥 ‘신청곡 접수함’이라고 하자."
+    },
+    {
+      "index": 29,
+      "speaker": "han-yujeong",
+      "text": "곡 제목, 가수, 하고 싶은 말. 이 정도면 되지?"
+    },
+    {
+      "index": 30,
+      "speaker": "seo-jina",
+      "text": "하고 싶은 말은 한 줄만. 길면 사연이랑 구분 안 돼."
+    },
+    {
+      "index": 31,
+      "speaker": "han-yujeong",
+      "text": "이름 칸은?"
+    },
+    {
+      "index": 32,
+      "speaker": "han-yujeong",
+      "text": "방송할 요일은 정했으니까, 오늘은 양식 만들고 접수만 열자."
+    },
+    {
+      "index": 33,
+      "speaker": "lee-sugyeong",
+      "text": "잠깐 시간 돼?"
+    },
+    {
+      "index": 34,
+      "speaker": "han-yujeong",
+      "text": "응. 무슨 일인데?"
+    },
+    {
+      "index": 35,
+      "speaker": "lee-sugyeong",
+      "text": "봄 축제 예산 배정표야. 방송부 몫은 아직 확정 아니고."
+    },
+    {
+      "index": 36,
+      "speaker": "lee-sugyeong",
+      "text": "장비 점검비랑 소모품비는 넣어 뒀어. 대신 방송부가 축제 홍보 방송을 맡아야 해."
+    },
+    {
+      "index": 37,
+      "speaker": "han-yujeong",
+      "text": "홍보 방송, 얼마나 해야 하는데?"
+    },
+    {
+      "index": 38,
+      "speaker": "lee-sugyeong",
+      "text": "축제 전 주부터 점심방송 시간에 안내를 내보내는 거야. 신청 부스, 공연 시간, 안전 수칙, 분실물 안내. 학생회에서 원고는 정리해서 줄게."
+    },
+    {
+      "index": 39,
+      "speaker": "seo-jina",
+      "text": "매일 해야 해요?"
+    },
+    {
+      "index": 40,
+      "speaker": "lee-sugyeong",
+      "text": "축제 전 주에는 매일. 길게는 안 해도 돼. 한 번에 삼 분 안쪽이면 돼."
+    },
+    {
+      "index": 41,
+      "speaker": "han-yujeong",
+      "text": "그럼 우리 원래 하던 사연 코너는?"
+    },
+    {
+      "index": 42,
+      "speaker": "lee-sugyeong",
+      "text": "방송부가 시간을 정하면 돼. 대신 홍보가 묻히면 안 돼. 예산 받는 동아리면 학교 행사에도 협조해야 하고."
+    },
+    {
+      "index": 43,
+      "speaker": "seo-jina",
+      "text": "사연 코너 시간은 줄이지 않을 거예요."
+    },
+    {
+      "index": 44,
+      "speaker": "lee-sugyeong",
+      "text": "그럼 방송 시간이 길어져."
+    },
+    {
+      "index": 45,
+      "speaker": "seo-jina",
+      "text": "신청곡 코너를 따로 하는 날에 홍보를 넣으면 돼요. 사연 읽는 날은 지금 순서대로 하고요."
+    },
+    {
+      "index": 46,
+      "speaker": "lee-sugyeong",
+      "text": "축제 전 주에 사연이 많으면?"
+    },
+    {
+      "index": 47,
+      "speaker": "seo-jina",
+      "text": "사연은 정해 둔 시간 안에서만 읽을게요. 홍보 때문에 답장을 빼지는 않을 거예요."
+    },
+    {
+      "index": 48,
+      "speaker": "han-yujeong",
+      "text": "신청곡도 이제 받을 거야. 신청곡 방송하는 날에 축제 안내를 같이 하면 청취율도 오를 수 있어."
+    },
+    {
+      "index": 49,
+      "speaker": "lee-sugyeong",
+      "text": "신청곡 코너를 새로 만드는 거야?"
+    },
+    {
+      "index": 50,
+      "speaker": "han-yujeong",
+      "text": "오늘부터 접수 받을 거예요."
+    },
+    {
+      "index": 51,
+      "speaker": "lee-sugyeong",
+      "text": "누가 몇 곡 신청했는지, 실제로 방송했는지 기록 남길 수 있어?"
+    },
+    {
+      "index": 52,
+      "speaker": "seo-jina",
+      "text": "남길 거예요. 사연이랑 신청곡은 따로 관리하고, 방송한 곡도 적을 거예요."
+    },
+    {
+      "index": 53,
+      "speaker": "lee-sugyeong",
+      "text": "그럼 학생회 쪽에는 그렇게 올릴게. 축제 홍보 방송 협조, 방송 기록 제출. 이 두 개가 조건이야."
+    },
+    {
+      "index": 54,
+      "speaker": "han-yujeong",
+      "text": "학생회가 방송 내용까지 정하는 건 아니지?"
+    },
+    {
+      "index": 55,
+      "speaker": "lee-sugyeong",
+      "text": "홍보 원고에 틀린 내용이 없는지만 확인할 거야. 방송부 사연이나 신청곡까지 학생회가 고르지는 않아."
+    },
+    {
+      "index": 56,
+      "speaker": "seo-jina",
+      "text": "홍보 원고는 방송 전에 받을게요. 당일에 바뀌면 안 돼요."
+    },
+    {
+      "index": 57,
+      "speaker": "lee-sugyeong",
+      "text": "알겠어. 행사 일정 바뀌는 경우만 바로 알려 줄게."
+    },
+    {
+      "index": 58,
+      "speaker": "lee-sugyeong",
+      "text": "그리고 방송부 예산이 들어가면 결과도 보여 줘야 해. 학생회도 그냥 돈만 썼다는 말 들으면 곤란하니까."
+    },
+    {
+      "index": 59,
+      "speaker": "han-yujeong",
+      "text": "우리도 방송부 없어지는 건 곤란해."
+    },
+    {
+      "index": 60,
+      "speaker": "lee-sugyeong",
+      "text": "그래서 온 거야. 오늘 안에 조건 확인받았다고 적어 둘게."
+    },
+    {
+      "index": 61,
+      "speaker": "seo-jina",
+      "text": "확인했어요."
+    },
+    {
+      "index": 62,
+      "speaker": "lee-sugyeong",
+      "text": "홍보 원고 정리되면 가져올게."
+    },
+    {
+      "index": 63,
+      "speaker": "han-yujeong",
+      "text": "학생회가 우리를 홍보 스피커로 쓰려는 거잖아."
+    },
+    {
+      "index": 64,
+      "speaker": "seo-jina",
+      "text": "지금은 숫자가 필요해."
+    },
+    {
+      "index": 65,
+      "speaker": "han-yujeong",
+      "text": "그래도 사연 시간까지 건드리려고 했잖아."
+    },
+    {
+      "index": 66,
+      "speaker": "seo-jina",
+      "text": "안 줄인다고 했어."
+    },
+    {
+      "index": 67,
+      "speaker": "han-yujeong",
+      "text": "축제 홍보 들으려고 신청곡 넣는 애들이 있을까?"
+    },
+    {
+      "index": 68,
+      "speaker": "seo-jina",
+      "text": "신청곡 때문에 듣는 애들도 생길 거야."
+    },
+    {
+      "index": 69,
+      "speaker": "han-yujeong",
+      "text": "너는 그렇게 딱 잘라 말할 때가 제일 무섭다."
+    },
+    {
+      "index": 70,
+      "speaker": "seo-jina",
+      "text": "접수함 열자."
+    },
+    {
+      "index": 71,
+      "speaker": "han-yujeong",
+      "text": "잠깐. 이거 우리가 붙인 지 얼마 안 됐는데?"
+    },
+    {
+      "index": 72,
+      "speaker": "seo-jina",
+      "text": "생각보다 많네."
+    },
+    {
+      "index": 73,
+      "speaker": "seo-jina",
+      "text": "내가 제목 적을게. 너는 날짜랑 순서대로 펴 줘."
+    },
+    {
+      "index": 74,
+      "speaker": "han-yujeong",
+      "text": "이름 적힌 건 따로 표시?"
+    },
+    {
+      "index": 75,
+      "speaker": "seo-jina",
+      "text": "응. 방송에서 부를지는 나중에 정하자."
+    },
+    {
+      "index": 76,
+      "speaker": "han-yujeong",
+      "text": "‘축제 준비하면서 듣고 싶은 노래’."
+    },
+    {
+      "index": 77,
+      "speaker": "han-yujeong",
+      "text": "‘친구랑 화해하고 싶어서’."
+    },
+    {
+      "index": 78,
+      "speaker": "han-yujeong",
+      "text": "‘체육대회 연습 끝나고 듣고 싶음’."
+    },
+    {
+      "index": 79,
+      "speaker": "han-yujeong",
+      "text": "이건 제목만 있어."
+    },
+    {
+      "index": 80,
+      "speaker": "seo-jina",
+      "text": "확인할 게 있어."
+    },
+    {
+      "index": 81,
+      "speaker": "han-yujeong",
+      "text": "같은 사람이야?"
+    },
+    {
+      "index": 82,
+      "speaker": "seo-jina",
+      "text": "확인하지 않기로 했잖아."
+    },
+    {
+      "index": 83,
+      "speaker": "han-yujeong",
+      "text": "그럼 이건?"
+    },
+    {
+      "index": 84,
+      "speaker": "seo-jina",
+      "text": "신청곡이야."
+    },
+    {
+      "index": 85,
+      "speaker": "han-yujeong",
+      "text": "그 곡만 왜 따로 빼 둬?"
+    },
+    {
+      "index": 86,
+      "speaker": "seo-jina",
+      "text": "순서 정하는 중이야."
+    },
+    {
+      "index": 87,
+      "speaker": "han-yujeong",
+      "text": "그럼 나는 계속 읽을게."
+    },
+    {
+      "index": 88,
+      "speaker": "han-yujeong",
+      "text": "‘제목만 방송해 주세요’."
+    },
+    {
+      "index": 89,
+      "speaker": "han-yujeong",
+      "text": "이 곡은 몇 번째로 넣을 건데?"
+    },
+    {
+      "index": 90,
+      "speaker": "seo-jina",
+      "text": "마지막."
+    },
+    {
+      "index": 91,
+      "speaker": "han-yujeong",
+      "text": "마지막 곡?"
+    },
+    {
+      "index": 92,
+      "speaker": "lee-sugyeong",
+      "text": "그럼 학생회 쪽에는 그렇게 올릴게. 축제 홍보 방송 협조, 방송 기록 제출. 이 두 개가 조건이야."
+    },
+    {
+      "index": 93,
+      "speaker": "han-yujeong",
+      "text": "학생회가 방송 내용까지 정하는 건 아니지?"
+    },
+    {
+      "index": 94,
+      "speaker": "lee-sugyeong",
+      "text": "홍보 원고에 틀린 내용이 없는지만 확인할 거야. 방송부 사연이나 신청곡까지 학생회가 고르지는 않아."
+    },
+    {
+      "index": 95,
+      "speaker": "seo-jina",
+      "text": "홍보 원고는 방송 전에 받을게요. 당일에 바뀌면 안 돼요."
+    },
+    {
+      "index": 96,
+      "speaker": "lee-sugyeong",
+      "text": "알겠어. 행사 일정 바뀌는 경우만 바로 알려 줄게."
+    },
+    {
+      "index": 97,
+      "speaker": "lee-sugyeong",
+      "text": "그리고 방송부 예산이 들어가면 결과도 보여 줘야 해. 학생회도 그냥 돈만 썼다는 말 들으면 곤란하니까."
+    },
+    {
+      "index": 98,
+      "speaker": "han-yujeong",
+      "text": "우리도 방송부 없어지는 건 곤란해."
+    },
+    {
+      "index": 99,
+      "speaker": "lee-sugyeong",
+      "text": "그래서 온 거야. 오늘 안에 조건 확인받았다고 적어 둘게."
+    },
+    {
+      "index": 100,
+      "speaker": "seo-jina",
+      "text": "확인했어요."
+    },
+    {
+      "index": 101,
+      "speaker": "lee-sugyeong",
+      "text": "홍보 원고 정리되면 가져올게."
+    },
+    {
+      "index": 102,
+      "speaker": "han-yujeong",
+      "text": "학생회가 우리를 홍보 스피커로 쓰려는 거잖아."
+    },
+    {
+      "index": 103,
+      "speaker": "seo-jina",
+      "text": "지금은 숫자가 필요해."
+    },
+    {
+      "index": 104,
+      "speaker": "han-yujeong",
+      "text": "그래도 사연 시간까지 건드리려고 했잖아."
+    },
+    {
+      "index": 105,
+      "speaker": "seo-jina",
+      "text": "안 줄인다고 했어."
+    },
+    {
+      "index": 106,
+      "speaker": "han-yujeong",
+      "text": "축제 홍보 들으려고 신청곡 넣는 애들이 있을까?"
+    },
+    {
+      "index": 107,
+      "speaker": "seo-jina",
+      "text": "신청곡 때문에 듣는 애들도 생길 거야."
+    },
+    {
+      "index": 108,
+      "speaker": "han-yujeong",
+      "text": "너는 그렇게 딱 잘라 말할 때가 제일 무섭다."
+    },
+    {
+      "index": 109,
+      "speaker": "seo-jina",
+      "text": "접수함 열자."
+    },
+    {
+      "index": 110,
+      "speaker": "han-yujeong",
+      "text": "잠깐. 이거 우리가 붙인 지 얼마 안 됐는데?"
+    },
+    {
+      "index": 111,
+      "speaker": "seo-jina",
+      "text": "생각보다 많네."
+    },
+    {
+      "index": 112,
+      "speaker": "seo-jina",
+      "text": "내가 제목 적을게. 너는 날짜랑 순서대로 펴 줘."
+    },
+    {
+      "index": 113,
+      "speaker": "han-yujeong",
+      "text": "이름 적힌 건 따로 표시?"
+    },
+    {
+      "index": 114,
+      "speaker": "seo-jina",
+      "text": "응. 방송에서 부를지는 나중에 정하자."
+    },
+    {
+      "index": 115,
+      "speaker": "han-yujeong",
+      "text": "‘축제 준비하면서 듣고 싶은 노래’."
+    },
+    {
+      "index": 116,
+      "speaker": "han-yujeong",
+      "text": "‘친구랑 화해하고 싶어서’."
+    },
+    {
+      "index": 117,
+      "speaker": "han-yujeong",
+      "text": "‘체육대회 연습 끝나고 듣고 싶음’."
+    },
+    {
+      "index": 118,
+      "speaker": "han-yujeong",
+      "text": "이건 제목만 있어."
+    },
+    {
+      "index": 119,
+      "speaker": "seo-jina",
+      "text": "확인할 게 있어."
+    },
+    {
+      "index": 120,
+      "speaker": "han-yujeong",
+      "text": "같은 사람이야?"
+    },
+    {
+      "index": 121,
+      "speaker": "seo-jina",
+      "text": "확인하지 않기로 했잖아."
+    },
+    {
+      "index": 122,
+      "speaker": "han-yujeong",
+      "text": "그럼 이건?"
+    },
+    {
+      "index": 123,
+      "speaker": "seo-jina",
+      "text": "신청곡이야."
+    },
+    {
+      "index": 124,
+      "speaker": "han-yujeong",
+      "text": "그 곡만 왜 따로 빼 둬?"
+    },
+    {
+      "index": 125,
+      "speaker": "seo-jina",
+      "text": "순서 정하는 중이야."
+    },
+    {
+      "index": 126,
+      "speaker": "han-yujeong",
+      "text": "그럼 나는 계속 읽을게."
+    },
+    {
+      "index": 127,
+      "speaker": "han-yujeong",
+      "text": "‘제목만 방송해 주세요’."
+    },
+    {
+      "index": 128,
+      "speaker": "han-yujeong",
+      "text": "이 곡은 몇 번째로 넣을 건데?"
+    },
+    {
+      "index": 129,
+      "speaker": "seo-jina",
+      "text": "마지막."
+    },
+    {
+      "index": 130,
+      "speaker": "han-yujeong",
+      "text": "마지막 곡?"
+    }
+  ]
+}

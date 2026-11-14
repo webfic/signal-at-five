@@ -1,0 +1,73 @@
+- facet: description
+  value: 2학년. 점심방송 익명 DJ '오후 다섯 시'. 마이크 앞에서만 당당하다.
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 사연의 익명성과 개인정보 보호를 지키려 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: traits
+  value: 사연 보관 책임을 느낀다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: desire
+  value: 방송부를 포기하지 않고 존속시키려 한다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: b520e88b-de6e-5787-b825-a04ab97b7736
+  value: 방송부원
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: b2c401be-8885-5da8-89ca-971a0b34a0a0
+  value: 방송부 담당 교사
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: relation
+  about: 90cfa0b3-e660-50d9-a1c9-c9cb0c596c1c
+  value: 익명 사연자와 익명 DJ로 관계를 맺다가 서로의 정체를 안다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: arc
+  value: '정체 공개 전 (씬 7): 익명 DJ로 방송하며 도현이 사연자라는 사실을 모른다 / 정체 공개 (씬 16): 도현이 익명 사연자였음을 알고, 도현도 진아가 익명 DJ였음을 안다 / 마지막 방송 (씬 32): 자신의 이름으로 방송부의 새 약속과 도현에게 보내는 답을 말한다'
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 시점
+  value: 3인칭 제한 시점의 중심 인물
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 방송 원고
+  value: 직접 쓴다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: DJ 신원
+  value: 16번째 씬에서 이도현에게 익명 DJ였음이 밝혀진다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 마지막 방송
+  value: 실명을 밝힌다
+  source:
+    origin: author
+    command: migrate 0.15
+- facet: fact
+  key: 태그
+  value: 방송부, DJ
+  source:
+    origin: author
+    command: migrate 0.15
